@@ -192,6 +192,19 @@
       transition: opacity .25s ease;
     }
     .gallery a:hover img { opacity: .92; }
+    .photo-caption {
+      display: block;
+      position: static;
+      padding: 9px 2px 0;
+      color: var(--muted);
+      background: transparent;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      line-height: 1.5;
+      direction: ltr;
+      text-align: left;
+    }
     footer {
       display: flex;
       align-items: center;
@@ -245,31 +258,31 @@
       <p>لقطات من الأرشيف — اضغط على أي صورة لعرضها بالحجم الكامل.</p>
     </div>
     <div class="gallery">
-      <a class="oslo-photo" href="IMG_0157.jpeg" title="BUGZZY SEGAL — Oslo, Norway"><img src="IMG_0157.jpeg" alt="BUGZZY SEGAL in Oslo, Norway" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_0158.jpeg" title="BUGZZY SEGAL"><img src="IMG_0158.jpeg" alt="BUGZZY SEGAL solo archive photo" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_0159.jpeg" title="BUGZZY and BONE — Magal Shmal, second photo"><img src="IMG_0159.jpeg" alt="BUGZZY and BONE in the second Magal Shmal photo" loading="lazy"></a>
-      <a href="IMG_0160.jpeg" title="BUGZZY &amp; BONE — Magal Shmal"><img src="IMG_0160.jpeg" alt="BUGZZY &amp; BONE together in the Magal Shmal music project" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_0161.jpeg" title="BUGZZY SEGAL — Downtown concert"><img src="IMG_0161.jpeg" alt="BUGZZY SEGAL performing at a Downtown concert" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_0162.jpeg" title="BONE"><img src="IMG_0162.jpeg" alt="BONE — BUGZZY &amp; BONE archive" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_0163.jpeg" title="BUGZZY and BONE together"><img src="IMG_0163.jpeg" alt="BUGZZY and BONE together" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_0164.jpeg" title="BUGZZY and BONE together"><img src="IMG_0164.jpeg" alt="BUGZZY and BONE together" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_2618.jpeg" title="BUGZZY and BONE together"><img src="IMG_2618.jpeg" alt="BUGZZY and BONE together" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_2621.jpeg" title="BUGZZY with Sadat El 3almy and Fifty"><img src="IMG_2621.jpeg" alt="BUGZZY with Sadat El 3almy and Fifty" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_2624.jpeg" title="BUGZZY SEGAL at the Giza Pyramids"><img src="IMG_2624.jpeg" alt="BUGZZY SEGAL at the Pyramids of Giza, Egypt" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_2625.jpeg" title="BUGZZY with Hussein Ghandy and Sadat El 3almy"><img src="IMG_2625.jpeg" alt="BUGZZY with Hussein Ghandy and Sadat El 3almy" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_2626.jpeg" title="BUGZZY SEGAL at El Madfaagya Studio"><img src="IMG_2626.jpeg" alt="BUGZZY SEGAL at El Madfaagya Studio" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_2627.jpeg" title="BUGZZY with Diesel of El Madfaagya"><img src="IMG_2627.jpeg" alt="BUGZZY with Diesel of El Madfaagya" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_2628.jpeg" title="BUGZZY SEGAL at the Koler El Obour concert"><img src="IMG_2628.jpeg" alt="BUGZZY SEGAL at the Koler El Obour concert" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_2629.jpeg" title="BUGZZY SEGAL at a Downtown concert"><img src="IMG_2629.jpeg" alt="BUGZZY SEGAL at a Downtown concert" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_2630.jpeg" title="BUGZZY SEGAL live concert"><img src="IMG_2630.jpeg" alt="BUGZZY SEGAL performing at a live concert" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_2632.jpeg" title="BUGZZY SEGAL with fans"><img src="IMG_2632.jpeg" alt="BUGZZY SEGAL with fans" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_2635.jpeg" title="BUGZZY SEGAL · Hurghada"><img src="IMG_2635.jpeg" alt="BUGZZY SEGAL in Hurghada, Egypt" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_2636.jpeg" title="BUGZZY SEGAL · Royal Palace of Norway"><img src="IMG_2636.jpeg" alt="BUGZZY SEGAL at the Royal Palace of Norway in Oslo" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_2643.jpeg" title="BUGZZY with Sadat El 3almy"><img src="IMG_2643.jpeg" alt="BUGZZY with Sadat El 3almy" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_2644.jpeg" title="BUGZZY SEGAL · RCC Studio"><img src="IMG_2644.jpeg" alt="BUGZZY SEGAL at the RCC studio" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_2646.jpeg" title="BUGZZY SEGAL · Giza Pyramids"><img src="IMG_2646.jpeg" alt="BUGZZY SEGAL at the Giza Pyramids in Egypt" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_2649.jpeg" title="BUGZZY SEGAL in Norway"><img src="IMG_2649.jpeg" alt="BUGZZY SEGAL in Norway" loading="lazy"></a>
-      <a class="oslo-photo" href="IMG_2742.jpeg" title="BUGZZY with Mario from Cuba"><img src="IMG_2742.jpeg" alt="BUGZZY with Mario from Cuba" loading="lazy"></a>
+      <a class="oslo-photo" href="IMG_0157.jpeg" title="BUGZZY SEGAL — Oslo, Norway"><img src="IMG_0157.jpeg" alt="BUGZZY SEGAL in Oslo, Norway" loading="lazy"><span class="photo-caption">BUGZZY SEGAL · OSLO, NORWAY</span></a>
+      <a class="oslo-photo" href="IMG_0158.jpeg" title="BUGZZY SEGAL"><img src="IMG_0158.jpeg" alt="BUGZZY SEGAL solo archive photo" loading="lazy"><span class="photo-caption">BUGZZY SEGAL</span></a>
+      <a class="oslo-photo" href="IMG_0159.jpeg" title="BUGZZY and BONE — Magal Shmal, second photo"><img src="IMG_0159.jpeg" alt="BUGZZY and BONE in the second Magal Shmal photo" loading="lazy"><span class="photo-caption">BUGZZY & BONE · MAGAL SHMAL 02</span></a>
+      <a href="IMG_0160.jpeg" title="BUGZZY &amp; BONE — Magal Shmal"><img src="IMG_0160.jpeg" alt="BUGZZY &amp; BONE together in the Magal Shmal music project" loading="lazy"><span class="photo-caption">BUGZZY & BONE · MAGAL SHMAL</span></a>
+      <a class="oslo-photo" href="IMG_0161.jpeg" title="BUGZZY SEGAL — Downtown concert"><img src="IMG_0161.jpeg" alt="BUGZZY SEGAL performing at a Downtown concert" loading="lazy"><span class="photo-caption">BUGZZY SEGAL · DOWNTOWN CONCERT</span></a>
+      <a class="oslo-photo" href="IMG_0162.jpeg" title="BONE"><img src="IMG_0162.jpeg" alt="BONE — BUGZZY &amp; BONE archive" loading="lazy"><span class="photo-caption">BONE</span></a>
+      <a class="oslo-photo" href="IMG_0163.jpeg" title="BUGZZY and BONE together"><img src="IMG_0163.jpeg" alt="BUGZZY and BONE together" loading="lazy"><span class="photo-caption">BUGZZY & BONE</span></a>
+      <a class="oslo-photo" href="IMG_0164.jpeg" title="BUGZZY and BONE together"><img src="IMG_0164.jpeg" alt="BUGZZY and BONE together" loading="lazy"><span class="photo-caption">BUGZZY & BONE</span></a>
+      <a class="oslo-photo" href="IMG_2618.jpeg" title="BUGZZY and BONE together"><img src="IMG_2618.jpeg" alt="BUGZZY and BONE together" loading="lazy"><span class="photo-caption">BUGZZY & BONE</span></a>
+      <a class="oslo-photo" href="IMG_2621.jpeg" title="BUGZZY with Sadat El 3almy and Fifty"><img src="IMG_2621.jpeg" alt="BUGZZY with Sadat El 3almy and Fifty" loading="lazy"><span class="photo-caption">BUGZZY · SADAT EL 3ALMY · FIFTY</span></a>
+      <a class="oslo-photo" href="IMG_2624.jpeg" title="BUGZZY SEGAL at the Giza Pyramids"><img src="IMG_2624.jpeg" alt="BUGZZY SEGAL at the Pyramids of Giza, Egypt" loading="lazy"><span class="photo-caption">BUGZZY SEGAL · GIZA PYRAMIDS</span></a>
+      <a class="oslo-photo" href="IMG_2625.jpeg" title="BUGZZY with Hussein Ghandy and Sadat El 3almy"><img src="IMG_2625.jpeg" alt="BUGZZY with Hussein Ghandy and Sadat El 3almy" loading="lazy"><span class="photo-caption">BUGZZY · HUSSEIN GHANDY · SADAT EL 3ALMY</span></a>
+      <a class="oslo-photo" href="IMG_2626.jpeg" title="BUGZZY SEGAL at El Madfaagya Studio"><img src="IMG_2626.jpeg" alt="BUGZZY SEGAL at El Madfaagya Studio" loading="lazy"><span class="photo-caption">BUGZZY SEGAL · EL MADFAAGYA STUDIO</span></a>
+      <a class="oslo-photo" href="IMG_2627.jpeg" title="BUGZZY with Diesel of El Madfaagya"><img src="IMG_2627.jpeg" alt="BUGZZY with Diesel of El Madfaagya" loading="lazy"><span class="photo-caption">BUGZZY · DIESEL EL MADFAAGYA</span></a>
+      <a class="oslo-photo" href="IMG_2628.jpeg" title="BUGZZY SEGAL at the Koler El Obour concert"><img src="IMG_2628.jpeg" alt="BUGZZY SEGAL at the Koler El Obour concert" loading="lazy"><span class="photo-caption">BUGZZY SEGAL · KOLER EL OBOUR CONCERT</span></a>
+      <a class="oslo-photo" href="IMG_2629.jpeg" title="BUGZZY SEGAL at a Downtown concert"><img src="IMG_2629.jpeg" alt="BUGZZY SEGAL at a Downtown concert" loading="lazy"><span class="photo-caption">BUGZZY SEGAL · DOWNTOWN CONCERT</span></a>
+      <a class="oslo-photo" href="IMG_2630.jpeg" title="BUGZZY SEGAL live concert"><img src="IMG_2630.jpeg" alt="BUGZZY SEGAL performing at a live concert" loading="lazy"><span class="photo-caption">BUGZZY SEGAL · LIVE CONCERT</span></a>
+      <a class="oslo-photo" href="IMG_2632.jpeg" title="BUGZZY SEGAL with fans"><img src="IMG_2632.jpeg" alt="BUGZZY SEGAL with fans" loading="lazy"><span class="photo-caption">BUGZZY SEGAL · WITH THE FANS</span></a>
+      <a class="oslo-photo" href="IMG_2635.jpeg" title="BUGZZY SEGAL · Hurghada"><img src="IMG_2635.jpeg" alt="BUGZZY SEGAL in Hurghada, Egypt" loading="lazy"><span class="photo-caption">BUGZZY SEGAL · HURGHADA, EGYPT</span></a>
+      <a class="oslo-photo" href="IMG_2636.jpeg" title="BUGZZY SEGAL · Royal Palace of Norway"><img src="IMG_2636.jpeg" alt="BUGZZY SEGAL at the Royal Palace of Norway in Oslo" loading="lazy"><span class="photo-caption">BUGZZY SEGAL · ROYAL PALACE OF NORWAY</span></a>
+      <a class="oslo-photo" href="IMG_2643.jpeg" title="BUGZZY with Sadat El 3almy"><img src="IMG_2643.jpeg" alt="BUGZZY with Sadat El 3almy" loading="lazy"><span class="photo-caption">BUGZZY · SADAT EL 3ALMY</span></a>
+      <a class="oslo-photo" href="IMG_2644.jpeg" title="BUGZZY SEGAL · RCC Studio"><img src="IMG_2644.jpeg" alt="BUGZZY SEGAL at the RCC studio" loading="lazy"><span class="photo-caption">BUGZZY SEGAL · RCC STUDIO</span></a>
+      <a class="oslo-photo" href="IMG_2646.jpeg" title="BUGZZY SEGAL · Giza Pyramids"><img src="IMG_2646.jpeg" alt="BUGZZY SEGAL at the Giza Pyramids in Egypt" loading="lazy"><span class="photo-caption">BUGZZY SEGAL · GIZA PYRAMIDS, EGYPT</span></a>
+      <a class="oslo-photo" href="IMG_2649.jpeg" title="BUGZZY SEGAL in Norway"><img src="IMG_2649.jpeg" alt="BUGZZY SEGAL in Norway" loading="lazy"><span class="photo-caption">BUGZZY SEGAL · NORWAY</span></a>
+      <a class="oslo-photo" href="IMG_2742.jpeg" title="BUGZZY with Mario from Cuba"><img src="IMG_2742.jpeg" alt="BUGZZY with Mario from Cuba" loading="lazy"><span class="photo-caption">BUGZZY · MARIO FROM CUBA</span></a>
     </div>
   </main>
 
