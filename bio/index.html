@@ -70,6 +70,10 @@
 
   </script>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800;900&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+
   <style>
 
     * { box-sizing: border-box; }
@@ -101,15 +105,24 @@
     }
 
     header h1 {
-
-      font-family: "Montserrat", "Cairo", sans-serif;\n      font-size: clamp(38px, 8.5vw, 70px);\n      font-weight: 900;\n      line-height: 1.12;\n      text-transform: uppercase;
-
+      font-family: "Montserrat", "Cairo", sans-serif;
+      font-size: clamp(38px, 8.5vw, 70px);
+      font-weight: 900;
+      line-height: 1.12;
+      text-transform: uppercase;
       letter-spacing: 3px;
-
       margin: 0;
-
       color: #fff;
+    }
 
+    header .tagline {
+      font-family: "Cairo", "Montserrat", sans-serif;
+      font-weight: 700;
+      font-size: clamp(16px, 3vw, 21px);
+      line-height: 1.8;
+      margin-top: 12px;
+      color: #d9b36c;
+      direction: rtl;
     }
 
     header p {
@@ -213,6 +226,8 @@
 <header>
 
   <h1>BUGZZY SEGAL</h1>
+
+  <p class="tagline" lang="ar">من شغفٍ بدأ في أوضة صغيرة… إلى صوتٍ خرج من قلب القاهرة</p>
 
   <p>Egyptian Hip-Hop Artist | BUGZZY & BONE | RCC</p>
 
