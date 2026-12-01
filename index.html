@@ -85,6 +85,21 @@ main{max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,70px) 80px}
 .work{background:#111;padding:24px;min-height:105px;display:flex;flex-direction:column;justify-content:center}
 .work strong{font-size:17px;font-weight:600}
 .work span{font-size:10px;color:var(--gold);margin-top:7px;letter-spacing:.1em}
+
+.music-player{margin:28px 0 12px;padding:24px;background:linear-gradient(135deg,#171512,#0d0d0d);border:1px solid #51452f;display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,.8fr);gap:22px;align-items:center}
+.player-screen{width:100%;aspect-ratio:16/9;background:#000;border:1px solid #3d3528;overflow:hidden}
+.player-screen iframe{width:100%;height:100%;border:0;display:block}
+.player-kicker{font-size:10px;letter-spacing:.2em;color:var(--gold);direction:ltr}
+.player-title{font-size:25px;margin:8px 0 16px}
+.player-controls{display:flex;gap:9px;flex-wrap:wrap}
+.player-controls button,.track-pick{background:transparent;color:var(--white);border:1px solid #65563a;padding:10px 14px;cursor:pointer;font:inherit}
+.player-controls button.primary{background:var(--gold);color:#111;border-color:var(--gold);font-weight:800}
+.player-list{display:flex;flex-direction:column;gap:7px;margin-top:18px}
+.track-pick{text-align:right;font-size:13px}
+.track-pick.active{border-color:var(--gold);color:var(--gold);background:#c7a66a12}
+.player-note{font-size:11px;color:var(--muted);margin:13px 0 0}
+@media(max-width:760px){.music-player{grid-template-columns:1fr;padding:16px}.player-title{font-size:22px}}
+
 .socials{display:flex;flex-wrap:wrap;gap:10px}
 .socials a{border:1px solid #45433f;padding:12px 17px;font-size:11px;letter-spacing:.08em}
 footer{border-top:1px solid var(--line);padding:28px clamp(20px,6vw,88px);display:flex;justify-content:space-between;gap:20px;color:#817d76;font-size:10px;letter-spacing:.12em}
@@ -168,6 +183,29 @@ footer{border-top:1px solid var(--line);padding:28px clamp(20px,6vw,88px);displa
       <a class="work" href="https://youtu.be/5Wtz8JIoQp8"><strong>العفريت العلبة</strong><span>BUGZZY · BONE · EGO ↗</span></a>
       <a class="work" href="https://youtu.be/RkV-TAmF7DU" target="_blank" rel="noopener"><strong>مصري</strong><span>BUGZZY · WATCH ON YOUTUBE ↗</span></a>
     </div>
+    <div class="section-head"><h2>BUGZZY Music Player</h2><span>PLAY YOUR SOUND</span></div>
+    <div class="music-player" dir="rtl">
+      <div>
+        <div class="player-kicker">NOW PLAYING · BUGZZY &amp; BONE</div>
+        <h3 class="player-title" id="player-track-title">مصري</h3>
+        <div class="player-screen"><div id="bugzzy-youtube-player"></div></div>
+        <div class="player-controls" style="margin-top:14px">
+          <button type="button" onclick="bugzzyPrev()">السابق</button>
+          <button type="button" class="primary" id="bugzzy-play" onclick="bugzzyPlay()">ابدأ الاستماع</button>
+          <button type="button" onclick="bugzzyNext()">التالي</button>
+        </div>
+        <p class="player-note">قد يمنع iPhone التشغيل التلقائي بالصوت؛ اضغط «ابدأ الاستماع» مرة واحدة لبدء الموسيقى.</p>
+      </div>
+      <div>
+        <div class="player-kicker">PLAYLIST · SELECTED TRACKS</div>
+        <div class="player-list" id="bugzzy-track-list">
+          <button class="track-pick active" type="button" onclick="bugzzySelect(0)">01 · مصري</button>
+          <button class="track-pick" type="button" onclick="bugzzySelect(1)">02 · مجال شمال</button>
+          <button class="track-pick" type="button" onclick="bugzzySelect(2)">03 · أنت أقوى من المخدرات</button>
+          <button class="track-pick" type="button" onclick="bugzzySelect(3)">04 · العفريت العلبة</button>
+        </div>
+      </div>
+    </div>
   </section>
   <section id="archive">
     <div class="section-head"><h2>Visual archive</h2><span>04 / PHOTOGRAPHY</span></div>
@@ -188,5 +226,43 @@ footer{border-top:1px solid var(--line);padding:28px clamp(20px,6vw,88px);displa
   </section>
 </main>
 <footer><span>© BUGZZY SEGAL</span><span>OFFICIAL ARTIST WEBSITE · CAIRO / WORLDWIDE</span></footer>
+
+<script>
+(function(){
+  const tracks=[
+    {title:"مصري",id:"RkV-TAmF7DU"},
+    {title:"مجال شمال",id:"rSQfjNwB2jc"},
+    {title:"أنت أقوى من المخدرات",id:"sRytgaiCc4Y"},
+    {title:"العفريت العلبة",id:"5Wtz8JIoQp8"}
+  ];
+  let current=0,player=null,ready=false;
+  window.onYouTubeIframeAPIReady=function(){
+    player=new YT.Player("bugzzy-youtube-player",{
+      videoId:tracks[0].id,
+      playerVars:{playsinline:1,rel:0,controls:1,autoplay:1},
+      events:{
+        onReady:function(e){ready=true;e.target.playVideo();},
+        onStateChange:function(e){if(e.data===YT.PlayerState.ENDED)window.bugzzyNext();}
+      }
+    });
+  };
+  const tag=document.createElement("script");
+  tag.src="https://www.youtube.com/iframe_api";
+  document.head.appendChild(tag);
+  window.bugzzySelect=function(i){
+    current=(i+tracks.length)%tracks.length;
+    document.getElementById("player-track-title").textContent=tracks[current].title;
+    document.querySelectorAll(".track-pick").forEach((b,j)=>b.classList.toggle("active",j===current));
+    if(ready)player.loadVideoById(tracks[current].id);
+    document.getElementById("bugzzy-play").textContent="تشغيل";
+  };
+  window.bugzzyPlay=function(){
+    if(ready){player.playVideo();document.getElementById("bugzzy-play").textContent="تشغيل";} 
+  };
+  window.bugzzyNext=function(){window.bugzzySelect(current+1);};
+  window.bugzzyPrev=function(){window.bugzzySelect(current-1);};
+})();
+</script>
+
 </body>
 </html>
