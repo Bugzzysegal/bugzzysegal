@@ -37,7 +37,7 @@
 <meta name="description" content="BUGZZY SEGAL (باجزى) is an Egyptian rap artist and founder of Refugees Camp Cairo (RCC), known for BUGZZY & BONE and Egyptian underground hip-hop.">
 
 <style>
-:root{--bg:#0b0b0b;--panel:#141414;--white:#f5f2ec;--muted:#a5a19a;--line:#30302e;--gold:#c7a66a}
+:root{--bg:#0b0b0b;--panel:#141414;--white:#f5f2ec;--muted:#a5a19a;--line:#30302e;--gold:#e33124}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Tahoma,sans-serif;line-height:1.7}
@@ -52,7 +52,7 @@ a:hover{color:var(--gold)}
 .hero-copy{padding:clamp(48px,8vw,120px) clamp(24px,7vw,100px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
 .eyebrow{font-size:10px;letter-spacing:.28em;color:var(--gold);font-weight:700;text-transform:uppercase;margin:0 0 24px}
 .name-video-row{display:flex;align-items:center;gap:24px;width:100%;flex-wrap:wrap}
-h1{font-size:clamp(32px,5.4vw,70px);line-height:1;letter-spacing:-.045em;font-weight:1000;margin:0;direction:ltr;text-align:left;white-space:nowrap;flex:0 0 auto;color:#f5f2ec;-webkit-text-stroke:1px #c7a66a;text-shadow:3px 3px 0 #70251f,6px 6px 0 #000;transform:none}
+h1{font-size:clamp(32px,5.4vw,70px);line-height:1;letter-spacing:-.045em;font-weight:1000;margin:0;direction:ltr;text-align:left;white-space:nowrap;flex:0 0 auto;color:#f5f2ec;-webkit-text-stroke:1px #e33124;text-shadow:3px 3px 0 #70251f,6px 6px 0 #000;transform:none}
 .featured-video{width:330px;max-width:100%;height:auto;aspect-ratio:16/9;flex:0 1 330px;border:1px solid #6e5a37;background:#000;box-shadow:0 12px 35px #0008;overflow:hidden}
 .featured-video iframe{width:100%;height:100%;min-height:185px;border:0;display:block}
 .video-caption{font-size:9px;color:var(--gold);letter-spacing:.18em;direction:ltr;margin:8px 0 0}
@@ -102,7 +102,7 @@ main{max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,70px) 80px}
 .player-controls button.primary{background:var(--gold);color:#111;border-color:var(--gold);font-weight:800}
 .player-list{display:flex;flex-direction:column;gap:7px;margin-top:18px}
 .track-pick{text-align:right;font-size:13px}
-.track-pick.active{border-color:var(--gold);color:var(--gold);background:#c7a66a12}
+.track-pick.active{border-color:var(--gold);color:var(--gold);background:#e3312412}
 .player-note{font-size:11px;color:var(--muted);margin:13px 0 0}
 @media(max-width:760px){.music-player{grid-template-columns:1fr;padding:16px}.player-title{font-size:22px}}
 
@@ -183,7 +183,7 @@ main{max-width:1320px}
 .about-label{color:var(--acid);font-weight:900;letter-spacing:.25em;line-height:2}
 .about-copy{color:#c9cdca}
 .about-copy strong{color:#fff}
-.story-photo img{border:1px solid rgba(227,49,36,.65);background:#101310}
+.story-photo img{border:1px solid rgba(227,49,36,.65);background:#110e0e}
 .story-photo figcaption{color:var(--acid);font-weight:800}
 .cards{gap:18px}
 .card{
@@ -195,13 +195,13 @@ main{max-width:1320px}
   content:"";position:absolute;width:150px;height:150px;border:1px solid rgba(227,49,36,.16);
   border-radius:50%;right:-58px;top:-65px;pointer-events:none;
 }
-.card:hover{transform:translateY(-5px);border-color:var(--acid);background:#171d13}
+.card:hover{transform:translateY(-5px);border-color:var(--acid);background:#1a1010}
 .card small,.card .link{color:var(--acid);font-weight:900}
 .card h3{font-size:clamp(27px,3vw,36px);font-weight:900}
 .card p{color:#b3b9b2}
 .work-list{border-color:#382927;background:#382927}
 .work{background:#101211;min-height:125px;transition:background .2s ease,padding .2s ease}
-.work:hover{background:#1b2117;padding-right:30px}
+.work:hover{background:#211110;padding-right:30px}
 .work strong{font-weight:800;color:#f5f6f2}
 .work span{color:var(--acid);font-weight:800}
 .music-player{
@@ -213,7 +213,7 @@ main{max-width:1320px}
 .player-screen{border:1px solid #7a3933}
 .player-note a{color:var(--acid)}
 .socials a{
-  border:1px solid #49302e;background:#101310;
+  border:1px solid #49302e;background:#110e0e;
   font-weight:900;letter-spacing:.12em;
 }
 .socials a:hover{background:var(--acid);border-color:var(--acid);color:#08090a;transform:translateY(-2px)}
@@ -400,3 +400,19 @@ footer{border-color:#382927;color:#a2a79f}
 
 </body>
 </html>
+
+
+<style id="bugzzy-red-final">
+/* Final red accent override */
+:root { --gold:#ed3026 !important; --acid:#ed3026 !important; }
+.eyebrow,.video-caption,.duo,.art-stamp,.section-head span,
+.about-label,.story-photo figcaption,.card small,.card .link,
+.work span,.player-kicker,.player-note a { color:#ed3026 !important; }
+.nav .contact { border-color:#ed3026 !important; color:#ed3026 !important; }
+.action:not(.secondary),.player-controls button.primary {
+  background:#ed3026 !important; border-color:#ed3026 !important;
+}
+.featured-video,.story-photo img,.player-screen { border-color:#ed3026 !important; }
+.card:hover,.socials a:hover { border-color:#ed3026 !important; }
+a:hover { color:#ed3026 !important; }
+</style>
