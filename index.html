@@ -355,10 +355,10 @@ footer{border-color:#382927;color:#a2a79f}
     </div>
     <div class="section-head"><h2>All selected tracks</h2><span>04 / TRACKS</span></div>
     <div class="work-list">
-      <a class="work" href="https://youtu.be/RkV-TAmF7DU" target="_blank" rel="noopener"><strong>مصري</strong><span>BUGZZY ↗</span></a>
-      <a class="work" href="https://youtu.be/rSQfjNwB2jc" target="_blank" rel="noopener"><strong>مجال شمال</strong><span>BUGZZY &amp; BONE ↗</span></a>
-      <a class="work" href="https://youtu.be/sRytgaiCc4Y" target="_blank" rel="noopener"><strong>أنت أقوى من المخدرات</strong><span>LISTEN ↗</span></a>
-      <a class="work" href="https://youtu.be/5Wtz8JIoQp8" target="_blank" rel="noopener"><strong>العفريت العلبة</strong><span>BUGZZY · BONE · EGO ↗</span></a>
+      <a class="work" href="https://youtu.be/RkV-TAmF7DU" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/RkV-TAmF7DU/hqdefault.jpg" alt="مصري — BUGZZY" loading="lazy"><strong>مصري</strong><span>BUGZZY ↗</span></a>
+      <a class="work" href="https://youtu.be/rSQfjNwB2jc" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/rSQfjNwB2jc/hqdefault.jpg" alt="مجال شمال — BUGZZY &amp; BONE" loading="lazy"><strong>مجال شمال</strong><span>BUGZZY &amp; BONE ↗</span></a>
+      <a class="work" href="https://youtu.be/sRytgaiCc4Y" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/sRytgaiCc4Y/hqdefault.jpg" alt="أنت أقوى من المخدرات — BUGZZY" loading="lazy"><strong>أنت أقوى من المخدرات</strong><span>LISTEN ↗</span></a>
+      <a class="work" href="https://youtu.be/5Wtz8JIoQp8" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/5Wtz8JIoQp8/hqdefault.jpg" alt="العفريت العلبة — BUGZZY, BONE &amp; EGO" loading="lazy"><strong>العفريت العلبة</strong><span>BUGZZY · BONE · EGO ↗</span></a>
     </div>
   </section>
   <section id="archive">
@@ -436,4 +436,21 @@ footer{border-color:#382927;color:#a2a79f}
 .featured-video,.story-photo img,.player-screen { border-color:#ed3026 !important; }
 .card:hover,.socials a:hover { border-color:#ed3026 !important; }
 a:hover { color:#ed3026 !important; }
+</style>
+
+<style id="track-thumbnail-gallery">
+.work-list { grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:16px !important; background:transparent !important; }
+.work-list .work {
+  display:flex !important; flex-direction:column !important; align-items:stretch !important;
+  justify-content:flex-start !important; padding:0 !important; background:#101211 !important;
+  overflow:hidden;
+}
+.work-list .work img {
+  display:block; width:100%; aspect-ratio:16/9; object-fit:cover;
+  margin:0 0 15px; background:#191919;
+}
+.work-list .work strong,.work-list .work span { margin-left:18px; margin-right:18px; }
+.work-list .work strong { font-size:20px; }
+.work-list .work span { margin-top:6px; margin-bottom:18px; }
+@media(max-width:560px){.work-list{grid-template-columns:1fr !important;}}
 </style>
