@@ -111,6 +111,128 @@ main{max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,70px) 80px}
 footer{border-top:1px solid var(--line);padding:28px clamp(20px,6vw,88px);display:flex;justify-content:space-between;gap:20px;color:#817d76;font-size:10px;letter-spacing:.12em}
 @media(max-width:760px){h1{font-size:clamp(28px,7.4vw,48px);white-space:nowrap;letter-spacing:-.055em}.topbar{height:auto;min-height:68px;padding:15px 20px;align-items:flex-start;gap:16px;flex-direction:column}.nav{gap:15px;flex-wrap:wrap}.hero{grid-template-columns:1fr}.hero-copy{padding:64px 25px 52px}.name-video-row{gap:22px}.featured-video{width:min(100%,420px)}.hero-art{min-height:280px}.hero-art:before{font-size:310px}.about-grid{grid-template-columns:1fr;gap:15px}.cards{grid-template-columns:1fr}.work-list{grid-template-columns:1fr 1fr}.section-head{padding-top:48px}footer{flex-direction:column}}
 @media(max-width:420px){.work-list{grid-template-columns:1fr}.nav{font-size:10px;gap:12px}.name-video-row{gap:20px}}
+
+/* GLOBAL HIP-HOP EDITION — original BUGZZY visual identity */
+:root{
+  --bg:#08090a;--panel:#111315;--white:#f4f4f1;--muted:#a2a5a6;
+  --line:#292d2f;--gold:#d6ff3f;--acid:#d6ff3f;
+}
+body{
+  background:
+    radial-gradient(ellipse at 78% 8%,rgba(214,255,63,.075),transparent 28rem),
+    radial-gradient(ellipse at 8% 38%,rgba(94,111,120,.10),transparent 30rem),
+    #08090a;
+  color:var(--white);font-family:Arial,Tahoma,sans-serif;
+}
+a{transition:color .2s ease,background .2s ease,border-color .2s ease,transform .2s ease}
+a:hover{color:var(--acid)}
+.topbar{
+  position:sticky;top:0;z-index:20;height:74px;
+  background:rgba(8,9,10,.88);backdrop-filter:blur(18px);
+  border-bottom:1px solid rgba(255,255,255,.10);
+}
+.brand{font-size:20px;letter-spacing:.20em;font-weight:1000;color:#fff}
+.nav{font-weight:800;color:#d5d7d4}
+.nav .contact{border:1px solid var(--acid);color:var(--acid);padding:10px 17px}
+.nav .contact:hover{background:var(--acid);color:#08090a}
+.hero{
+  min-height:min(790px,calc(100vh - 74px));position:relative;
+  grid-template-columns:1fr 1fr;
+  background:linear-gradient(125deg,#101315 0%,#090a0b 55%,#151914 100%);
+  border-bottom:1px solid #343a32;
+}
+.hero-copy{position:relative;z-index:2;padding-top:clamp(54px,8vw,115px);padding-bottom:clamp(54px,8vw,115px)}
+.eyebrow{color:var(--acid);font-size:11px;letter-spacing:.30em}
+h1{
+  font-size:clamp(38px,6.2vw,86px);letter-spacing:-.075em;
+  color:#f7f8f4;-webkit-text-stroke:0;
+  text-shadow:0 0 28px rgba(214,255,63,.10),4px 4px 0 #20251c;
+  font-weight:1000;
+}
+.featured-video{border:1px solid rgba(214,255,63,.65);box-shadow:0 18px 60px #000b}
+.video-caption{color:var(--acid)}
+.hero-ar{font-size:clamp(27px,3.5vw,43px);font-weight:900;color:#fff}
+.duo{color:var(--acid);font-weight:900}
+.intro{color:#c2c7c3;font-size:16px}
+.action{
+  background:var(--acid);color:#08090a;border:1px solid var(--acid);
+  padding:14px 23px;font-weight:900;letter-spacing:.13em;
+}
+.action:hover{background:#fff;border-color:#fff;color:#08090a;transform:translateY(-2px)}
+.action.secondary{background:transparent;color:#fff;border-color:#727a70}
+.action.secondary:hover{background:#fff;color:#08090a;border-color:#fff}
+.hero-art{background:#141815}
+.hero-art img{filter:contrast(1.06) saturate(.82);object-position:center 36%}
+.hero-art:before{
+  background:linear-gradient(90deg,rgba(8,9,10,.04),rgba(8,9,10,.12)),
+  linear-gradient(0deg,rgba(8,9,10,.72),transparent 46%);
+}
+.hero-art:after{color:var(--acid);font-weight:900}
+.art-stamp{color:var(--acid);font-weight:900}
+main{max-width:1320px}
+.section-head{
+  border-bottom:1px solid #353b34;
+  padding-top:82px;padding-bottom:23px;margin-bottom:30px;
+}
+.section-head h2{
+  font-size:clamp(28px,4.4vw,48px);font-weight:900;
+  letter-spacing:-.055em;color:#fff;
+}
+.section-head span{color:var(--acid);font-weight:900}
+.about-grid{grid-template-columns:.65fr 1.5fr;gap:clamp(25px,6vw,90px)}
+.about-label{color:var(--acid);font-weight:900;letter-spacing:.25em;line-height:2}
+.about-copy{color:#c9cdca}
+.about-copy strong{color:#fff}
+.story-photo img{border:1px solid rgba(214,255,63,.65);background:#101310}
+.story-photo figcaption{color:var(--acid);font-weight:800}
+.cards{gap:18px}
+.card{
+  position:relative;overflow:hidden;background:linear-gradient(145deg,#171b17,#0e1010);
+  border:1px solid #30382c;min-height:205px;padding:32px;
+  transition:transform .25s ease,border-color .25s ease,background .25s ease;
+}
+.card:after{
+  content:"";position:absolute;width:150px;height:150px;border:1px solid rgba(214,255,63,.16);
+  border-radius:50%;right:-58px;top:-65px;pointer-events:none;
+}
+.card:hover{transform:translateY(-5px);border-color:var(--acid);background:#171d13}
+.card small,.card .link{color:var(--acid);font-weight:900}
+.card h3{font-size:clamp(27px,3vw,36px);font-weight:900}
+.card p{color:#b3b9b2}
+.work-list{border-color:#30382c;background:#30382c}
+.work{background:#101211;min-height:125px;transition:background .2s ease,padding .2s ease}
+.work:hover{background:#1b2117;padding-right:30px}
+.work strong{font-weight:800;color:#f5f6f2}
+.work span{color:var(--acid);font-weight:800}
+.music-player{
+  background:linear-gradient(135deg,#171d14,#0b0d0c);
+  border:1px solid #56613d;box-shadow:0 18px 55px #0005;
+}
+.player-kicker{color:var(--acid);font-weight:900}
+.player-title{font-weight:900}
+.player-screen{border:1px solid #71834a}
+.player-note a{color:var(--acid)}
+.socials a{
+  border:1px solid #424a3c;background:#101310;
+  font-weight:900;letter-spacing:.12em;
+}
+.socials a:hover{background:var(--acid);border-color:var(--acid);color:#08090a;transform:translateY(-2px)}
+footer{border-color:#30382c;color:#a2a79f}
+@media(max-width:760px){
+  .topbar{position:relative}
+  .hero{grid-template-columns:1fr}
+  .hero-copy{padding:58px 24px 48px}
+  .hero-art{min-height:390px}
+  .about-grid{grid-template-columns:1fr;gap:16px}
+  .section-head{padding-top:58px}
+  .card{min-height:180px;padding:25px}
+}
+@media(max-width:420px){
+  h1{font-size:clamp(34px,9vw,46px)}
+  .hero-art{min-height:320px}
+  .brand{font-size:17px}
+}
+
 </style>
 
 </head>
