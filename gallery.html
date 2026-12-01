@@ -216,6 +216,9 @@
       transition: opacity .25s ease;
     }
     .gallery a:hover img { opacity: .88; }
+    .gallery a.oslo-photo { border-color: var(--acid); }
+    .gallery a.oslo-photo::after { opacity: 1; transform: translateY(0); }
+    .photo-caption { position:absolute; right:14px; bottom:13px; padding:6px 9px; background:rgba(8,9,10,.88); color:var(--acid); font-size:10px; font-weight:900; letter-spacing:1px; direction:ltr; z-index:2; }
     footer {
       display: flex;
       align-items: center;
@@ -269,7 +272,7 @@
       <p>لقطات من الأرشيف — اضغط على أي صورة لعرضها بالحجم الكامل.</p>
     </div>
     <div class="gallery">
-      <a href="IMG_0157.jpeg"><img src="IMG_0157.jpeg" alt="BUGZZY SEGAL archive photo 1" loading="lazy"></a>
+      <a class="oslo-photo" href="IMG_0157.jpeg" title="BUGZZY SEGAL — Oslo, Norway"><img src="IMG_0157.jpeg" alt="BUGZZY SEGAL in Oslo, Norway" loading="lazy"><span class="photo-caption">BUGZZY SEGAL · OSLO, NORWAY</span></a>
       <a href="IMG_0158.jpeg"><img src="IMG_0158.jpeg" alt="BUGZZY SEGAL archive photo 2" loading="lazy"></a>
       <a href="IMG_0159.jpeg"><img src="IMG_0159.jpeg" alt="BUGZZY SEGAL archive photo 3" loading="lazy"></a>
       <a href="IMG_0160.jpeg" title="BUGZZY &amp; BONE — Magal Shmal"><img src="IMG_0160.jpeg" alt="BUGZZY &amp; BONE together in the Magal Shmal music project" loading="lazy"></a>
