@@ -51,7 +51,11 @@ a:hover{color:var(--gold)}
 .hero{min-height:min(760px,calc(100vh - 76px));display:grid;grid-template-columns:1.05fr .95fr;align-items:stretch;border-bottom:1px solid var(--line);background:linear-gradient(115deg,#101010,#181715 58%,#0d0d0d)}
 .hero-copy{padding:clamp(48px,8vw,120px) clamp(24px,7vw,100px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
 .eyebrow{font-size:10px;letter-spacing:.28em;color:var(--gold);font-weight:700;text-transform:uppercase;margin:0 0 24px}
-h1{font-size:clamp(58px,9.3vw,132px);line-height:.82;letter-spacing:-.085em;font-weight:900;margin:0;direction:ltr;text-align:left}
+.name-video-row{display:flex;align-items:center;gap:24px;width:100%;flex-wrap:wrap}
+h1{font-size:clamp(58px,7.5vw,112px);line-height:.82;letter-spacing:-.085em;font-weight:900;margin:0;direction:ltr;text-align:left;flex:0 0 auto}
+.featured-video{width:min(100%,330px);aspect-ratio:16/9;border:1px solid #6e5a37;background:#000;box-shadow:0 12px 35px #0008;overflow:hidden}
+.featured-video iframe{width:100%;height:100%;border:0;display:block}
+.video-caption{font-size:9px;color:var(--gold);letter-spacing:.18em;direction:ltr;margin:8px 0 0}
 .hero-ar{font-size:clamp(22px,3vw,34px);font-weight:600;margin:27px 0 4px;color:#e9e4dc}
 .duo{font-size:13px;letter-spacing:.22em;color:var(--gold);direction:ltr;margin:5px 0 22px}
 .intro{max-width:430px;color:#bcb7ae;font-size:15px;line-height:2;margin:0 0 30px}
@@ -84,8 +88,8 @@ main{max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,70px) 80px}
 .socials{display:flex;flex-wrap:wrap;gap:10px}
 .socials a{border:1px solid #45433f;padding:12px 17px;font-size:11px;letter-spacing:.08em}
 footer{border-top:1px solid var(--line);padding:28px clamp(20px,6vw,88px);display:flex;justify-content:space-between;gap:20px;color:#817d76;font-size:10px;letter-spacing:.12em}
-@media(max-width:760px){.topbar{height:auto;min-height:68px;padding:15px 20px;align-items:flex-start;gap:16px;flex-direction:column}.nav{gap:15px;flex-wrap:wrap}.hero{grid-template-columns:1fr}.hero-copy{padding:64px 25px 52px}.hero-art{min-height:280px}.hero-art:before{font-size:310px}.about-grid{grid-template-columns:1fr;gap:15px}.cards{grid-template-columns:1fr}.work-list{grid-template-columns:1fr 1fr}.section-head{padding-top:48px}footer{flex-direction:column}}
-@media(max-width:420px){.work-list{grid-template-columns:1fr}.nav{font-size:10px;gap:12px}}
+@media(max-width:760px){.topbar{height:auto;min-height:68px;padding:15px 20px;align-items:flex-start;gap:16px;flex-direction:column}.nav{gap:15px;flex-wrap:wrap}.hero{grid-template-columns:1fr}.hero-copy{padding:64px 25px 52px}.name-video-row{gap:22px}.featured-video{width:min(100%,420px)}.hero-art{min-height:280px}.hero-art:before{font-size:310px}.about-grid{grid-template-columns:1fr;gap:15px}.cards{grid-template-columns:1fr}.work-list{grid-template-columns:1fr 1fr}.section-head{padding-top:48px}footer{flex-direction:column}}
+@media(max-width:420px){.work-list{grid-template-columns:1fr}.nav{font-size:10px;gap:12px}.name-video-row{gap:20px}}
 </style>
 
 </head>
@@ -103,7 +107,15 @@ footer{border-top:1px solid var(--line);padding:28px clamp(20px,6vw,88px);displa
 <header class="hero">
   <div class="hero-copy">
     <p class="eyebrow">EGYPTIAN HIP-HOP ARTIST · CAIRO</p>
-    <h1>BUGZZY<br>SEGAL</h1>
+    <div class="name-video-row">
+      <h1>BUGZZY<br>SEGAL</h1>
+      <div>
+        <div class="featured-video">
+          <iframe src="https://www.youtube-nocookie.com/embed/0Ajh3dEzlpM?autoplay=1&mute=0&controls=1&rel=0&playsinline=1" title="BUGZZY featured video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+        <div class="video-caption">FEATURED VIDEO · BUGZZY</div>
+      </div>
+    </div>
     <div class="hero-ar">باجزى سيجال</div>
     <div class="duo">BUGZZY &amp; BONE&nbsp;&nbsp; / &nbsp;&nbsp;RCC</div>
     <p class="intro">من مشهد الأندرغراوند في القاهرة إلى أرشيف موسيقي مستقل. اكتشف عالم باجزى سيجال وأعماله مع BUGZZY &amp; BONE.</p>
