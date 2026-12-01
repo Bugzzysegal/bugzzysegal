@@ -38,31 +38,113 @@
 
     "@context": "https://schema.org",
 
-    "@type": "Person",
+    "@graph": [
 
-    "name": "BUGZZY SEGAL",
+      {
 
-    "alternateName": ["BUGZZY", "باجزى", "باجزى سيجال"],
+        "@type": "Person",
 
-    "description": "Egyptian hip-hop artist and founder of Refugees Camp Cairo (RCC), also known for the music project BUGZZY & BONE.",
+        "@id": "https://bugzzysegal.github.io/bugzzysegal/bio/#bugzzy-segal",
 
-    "genre": ["Hip-Hop", "Rap"],
+        "name": "BUGZZY SEGAL",
 
-    "url": "https://bugzzysegal.github.io/bugzzysegal/",
+        "alternateName": ["BUGZZY", "باجزى", "باجزى سيجال"],
 
-    "sameAs": [
+        "description": "Egyptian hip-hop artist and founder of Refugees Camp Cairo (RCC), also known for the music project BUGZZY & BONE.",
 
-      "https://youtube.com/@bugzzybone",
+        "genre": ["Hip-Hop", "Rap"],
 
-      "https://www.tiktok.com/@bugzzysegal",
+        "url": "https://bugzzysegal.github.io/bugzzysegal/",
 
-      "https://on.soundcloud.com/oFn58Wu8c6yG38MoWH",
+        "sameAs": [
 
-      "https://legacy.reverbnation.com/refugeescampcairo",
+          "https://youtube.com/@bugzzybone",
 
-      "https://myspace.com/generalrccrefugees2000",
+          "https://www.tiktok.com/@bugzzysegal",
 
-      "https://flic.kr/ps/2Ztfqz"
+          "https://on.soundcloud.com/oFn58Wu8c6yG38MoWH",
+
+          "https://legacy.reverbnation.com/refugeescampcairo",
+
+          "https://myspace.com/generalrccrefugees2000",
+
+          "https://www.facebook.com/share/1boQuqfa1X/",
+
+          "https://flic.kr/ps/2Ztfqz"
+
+        ],
+
+        "founder": { "@id": "https://bugzzysegal.github.io/bugzzysegal/bio/#rcc" },
+
+        "memberOf": { "@id": "https://bugzzysegal.github.io/bugzzysegal/bio/#bugzzy-bone" }
+
+      },
+
+      {
+
+        "@type": "MusicGroup",
+
+        "@id": "https://bugzzysegal.github.io/bugzzysegal/bio/#rcc",
+
+        "name": "Refugees Camp Cairo",
+
+        "alternateName": "RCC",
+
+        "founder": { "@id": "https://bugzzysegal.github.io/bugzzysegal/bio/#bugzzy-segal" },
+
+        "sameAs": [
+
+          "https://legacy.reverbnation.com/refugeescampcairo",
+
+          "https://myspace.com/generalrccrefugees2000",
+
+          "https://www.facebook.com/share/1boQuqfa1X/"
+
+        ]
+
+      },
+
+      {
+
+        "@type": "MusicGroup",
+
+        "@id": "https://bugzzysegal.github.io/bugzzysegal/bio/#bugzzy-bone",
+
+        "name": "BUGZZY & BONE",
+
+        "member": { "@id": "https://bugzzysegal.github.io/bugzzysegal/bio/#bugzzy-segal" },
+
+        "url": "https://youtube.com/@bugzzybone"
+
+      },
+
+      {
+
+        "@type": "MusicAlbum",
+
+        "name": "أوعه العو",
+
+        "datePublished": "2011",
+
+        "byArtist": { "@id": "https://bugzzysegal.github.io/bugzzysegal/bio/#bugzzy-segal" },
+
+        "url": "https://youtube.com/playlist?list=PLFBE3BFDDC285B1E9"
+
+      },
+
+      {
+
+        "@type": "MusicAlbum",
+
+        "name": "الكبير كبير",
+
+        "datePublished": "2013",
+
+        "byArtist": { "@id": "https://bugzzysegal.github.io/bugzzysegal/bio/#bugzzy-segal" },
+
+        "url": "https://youtube.com/playlist?list=PLz5iwMq3ZiRCwWhrb8F5ixSTaJHAWa-VN"
+
+      }
 
     ]
 
