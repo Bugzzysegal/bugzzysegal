@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://bugzzysegal.github.io/bugzzysegal/sitemap.xml
+Sitemap: https://bugzzysegal.github.io/bugzzysegal/image-sitemap.xml
