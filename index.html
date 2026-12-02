@@ -339,7 +339,8 @@ footer{border-color:#382927;color:#a2a79f}
   <section id="music">
     <div class="section-head"><h2>Selected releases</h2><span>02 / MUSIC</span></div>
     <div class="cards">
-      <a class="card" href="https://youtube.com/playlist?list=PLFBE3BFDDC285B1E9">
+      <a class="card album-cover-card" href="https://youtube.com/playlist?list=PLFBE3BFDDC285B1E9">
+        <img class="album-cover" src="IMG_0281.jpeg" alt="غلاف ألبوم أوعه العو — BUGZZY، 2011" loading="lazy">
         <small>ALBUM · 2011</small><h3>أوعه العو</h3><p>BUGZZY — Album archive</p><span class="link">LISTEN TO THE ALBUM ↗</span>
       </a>
       <a class="card" href="https://youtube.com/playlist?list=PLz5iwMq3ZiRCwWhrb8F5ixSTaJHAWa-VN">
@@ -506,4 +507,9 @@ a:hover { color:#ed3026 !important; }
 }
 .socials a:hover { transform:translateY(-3px) scale(1.04); }
 @media(max-width:420px){.socials a{width:48px;height:48px}.socials a svg{width:24px;height:24px}}
+</style>
+
+<style id="album-cover-artwork">
+.album-cover-card{align-items:flex-start;}
+.album-cover-card .album-cover{display:block;width:min(100%,260px);aspect-ratio:1/1;object-fit:cover;margin:0 auto 22px;}
 </style>
