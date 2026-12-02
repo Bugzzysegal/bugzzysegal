@@ -14,13 +14,82 @@
 <meta property="og:url" content="https://bugzzysegal.github.io/bugzzysegal/artist-profile.html">
 <script type="application/ld+json">
 {
- "@context":"https://schema.org",
- "@graph":[
-  {"@type":"Person","@id":"https://bugzzysegal.github.io/bugzzysegal/#bugzzy-segal","name":"BUGZZY SEGAL","alternateName":["باجزى سيجال","باجزى","BUGZZY"],"description":"Egyptian rapper, lyricist and music arranger; founder of Refugees Camp Cairo (RCC) and member of BUGZZY & BONE.","url":"https://bugzzysegal.github.io/bugzzysegal/","sameAs":["https://youtube.com/@bugzzybone","https://www.tiktok.com/@bugzzysegal","https://on.soundcloud.com/oFn58Wu8c6yG38MoWH","https://legacy.reverbnation.com/refugeescampcairo","https://myspace.com/generalrccrefugees2000","https://www.facebook.com/share/1boQuqfa1X/"]},
-  {"@type":"Person","@id":"https://bugzzysegal.github.io/bugzzysegal/#lil-bone","name":"Lil Bone","alternateName":["Bone","بون"],"description":"Rapper and performer; member of BUGZZY & BONE."},
-  {"@type":"MusicGroup","@id":"https://bugzzysegal.github.io/bugzzysegal/artist-profile.html#bugzzy-bone","name":"BUGZZY & BONE","alternateName":["باجزى وبون","Bugzzy and Bone"],"genre":["Egyptian hip-hop","Egyptian rap","Mahraganat"],"foundingLocation":{"@type":"City","name":"Cairo","address":{"@type":"PostalAddress","addressCountry":"EG"}},"member":[{"@id":"https://bugzzysegal.github.io/bugzzysegal/#bugzzy-segal"},{"@id":"https://bugzzysegal.github.io/bugzzysegal/#lil-bone"}],"url":"https://youtube.com/@bugzzybone","mainEntityOfPage":"https://bugzzysegal.github.io/bugzzysegal/artist-profile.html"},
-  {"@type":"MusicGroup","name":"Refugees Camp Cairo","alternateName":["RCC","R.C.C."],"url":"https://legacy.reverbnation.com/refugeescampcairo","foundingLocation":{"@type":"City","name":"Cairo","address":{"@type":"PostalAddress","addressCountry":"EG"}}}
- ]
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://bugzzysegal.github.io/bugzzysegal/#bugzzy-segal",
+      "name": "BUGZZY SEGAL",
+      "alternateName": ["باجزى سيجال", "باجزى", "BUGZZY"],
+      "jobTitle": ["Rapper", "Lyricist", "Music Arranger"],
+      "nationality": { "@type": "Country", "name": "Egypt" },
+      "url": "https://bugzzysegal.github.io/bugzzysegal/",
+      "image": "https://bugzzysegal.github.io/bugzzysegal/IMG_0280.jpeg",
+      "sameAs": [
+        "https://youtube.com/@bugzzybone",
+        "https://www.tiktok.com/@bugzzysegal",
+        "https://on.soundcloud.com/oFn58Wu8c6yG38MoWH",
+        "https://legacy.reverbnation.com/refugeescampcairo",
+        "https://myspace.com/generalrccrefugees2000",
+        "https://www.facebook.com/share/1boQuqfa1X/"
+      ],
+      "memberOf": { "@id": "https://bugzzysegal.github.io/bugzzysegal/artist-profile.html#bugzzy-bone" },
+      "founder": { "@id": "https://bugzzysegal.github.io/bugzzysegal/artist-profile.html#rcc" }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://bugzzysegal.github.io/bugzzysegal/artist-profile.html#lil-bone",
+      "name": "Lil Bone",
+      "alternateName": ["Bone", "بون"],
+      "jobTitle": "Rapper"
+    },
+    {
+      "@type": "MusicGroup",
+      "@id": "https://bugzzysegal.github.io/bugzzysegal/artist-profile.html#bugzzy-bone",
+      "name": "BUGZZY & BONE",
+      "alternateName": ["باجزى وبون", "Bugzzy and Bone"],
+      "genre": ["Egyptian Hip Hop", "Egyptian Rap", "Mahraganat"],
+      "member": [
+        { "@id": "https://bugzzysegal.github.io/bugzzysegal/#bugzzy-segal" },
+        { "@id": "https://bugzzysegal.github.io/bugzzysegal/artist-profile.html#lil-bone" }
+      ],
+      "url": "https://youtube.com/@bugzzybone",
+      "album": [
+        {
+          "@type": "MusicAlbum",
+          "@id": "https://bugzzysegal.github.io/bugzzysegal/#ou3a-el-3o",
+          "name": "أوعه العو",
+          "alternateName": "O3a El 3o",
+          "datePublished": "2011",
+          "url": "https://youtube.com/playlist?list=PLFBE3BFDDC285B1E9",
+          "byArtist": { "@id": "https://bugzzysegal.github.io/bugzzysegal/artist-profile.html#bugzzy-bone" }
+        },
+        {
+          "@type": "MusicAlbum",
+          "@id": "https://bugzzysegal.github.io/bugzzysegal/#el-kbeer-kbeer",
+          "name": "الكبير كبير",
+          "alternateName": "El Kbeer Kbeer",
+          "datePublished": "2013",
+          "url": "https://youtube.com/playlist?list=PLz5iwMq3ZiRCwWhrb8F5ixSTaJHAWa-VN",
+          "byArtist": { "@id": "https://bugzzysegal.github.io/bugzzysegal/artist-profile.html#bugzzy-bone" }
+        }
+      ],
+      "mainEntityOfPage": "https://bugzzysegal.github.io/bugzzysegal/artist-profile.html"
+    },
+    {
+      "@type": "MusicGroup",
+      "@id": "https://bugzzysegal.github.io/bugzzysegal/artist-profile.html#rcc",
+      "name": "Refugees Camp Cairo",
+      "alternateName": ["RCC", "R.C.C."],
+      "genre": ["Hip Hop", "Rap"],
+      "foundingLocation": {
+        "@type": "City",
+        "name": "Cairo",
+        "address": { "@type": "PostalAddress", "addressCountry": "EG" }
+      },
+      "url": "https://legacy.reverbnation.com/refugeescampcairo"
+    }
+  ]
 }
 </script>
 <style>
