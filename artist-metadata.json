@@ -1,0 +1,90 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://bugzzysegal.github.io/bugzzysegal/#bugzzy-segal",
+      "name": "BUGZZY SEGAL",
+      "alternateName": [
+        "باجزى سيجال",
+        "باجزى",
+        "BUGZZY"
+      ],
+      "description": "Egyptian rapper, lyricist and music arranger associated with Cairo's independent hip-hop scene; founder of Refugees Camp Cairo (RCC).",
+      "nationality": {
+        "@type": "Country",
+        "name": "Egypt"
+      },
+      "url": "https://bugzzysegal.github.io/bugzzysegal/",
+      "image": "https://bugzzysegal.github.io/bugzzysegal/IMG_0280.jpeg",
+      "sameAs": [
+        "https://youtube.com/@bugzzybone",
+        "https://www.tiktok.com/@bugzzysegal",
+        "https://on.soundcloud.com/oFn58Wu8c6yG38MoWH",
+        "https://legacy.reverbnation.com/refugeescampcairo",
+        "https://myspace.com/generalrccrefugees2000",
+        "https://www.facebook.com/share/1boQuqfa1X/"
+      ],
+      "memberOf": {
+        "@id": "https://bugzzysegal.github.io/bugzzysegal/artist-profile.html#bugzzy-bone"
+      },
+      "founder": {
+        "@id": "https://bugzzysegal.github.io/bugzzysegal/artist-profile.html#rcc"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://bugzzysegal.github.io/bugzzysegal/artist-profile.html#bone",
+      "name": "Bone",
+      "alternateName": [
+        "بون"
+      ],
+      "jobTitle": "Rapper"
+    },
+    {
+      "@type": "MusicGroup",
+      "@id": "https://bugzzysegal.github.io/bugzzysegal/artist-profile.html#bugzzy-bone",
+      "name": "BUGZZY & BONE",
+      "alternateName": [
+        "باجزى وبون",
+        "Bugzzy and Bone"
+      ],
+      "genre": [
+        "Egyptian Hip Hop",
+        "Egyptian Rap",
+        "Mahraganat"
+      ],
+      "member": [
+        {
+          "@id": "https://bugzzysegal.github.io/bugzzysegal/#bugzzy-segal"
+        },
+        {
+          "@id": "https://bugzzysegal.github.io/bugzzysegal/artist-profile.html#bone"
+        }
+      ],
+      "url": "https://youtube.com/@bugzzybone"
+    },
+    {
+      "@type": "MusicGroup",
+      "@id": "https://bugzzysegal.github.io/bugzzysegal/artist-profile.html#rcc",
+      "name": "Refugees Camp Cairo",
+      "alternateName": [
+        "RCC",
+        "R.C.C."
+      ],
+      "genre": [
+        "Hip Hop",
+        "Rap"
+      ],
+      "foundingLocation": {
+        "@type": "City",
+        "name": "Cairo",
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "EG"
+        }
+      },
+      "url": "https://legacy.reverbnation.com/refugeescampcairo"
+    }
+  ]
+}
