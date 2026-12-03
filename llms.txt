@@ -347,3 +347,9 @@ These five pages provide original localized biographies and navigation to the of
 - Huautla Mazatec (Enna): https://bugzzysegal.github.io/bugzzysegal/mau/ — community language draft
 - Yaqui (Yoeme): https://bugzzysegal.github.io/bugzzysegal/yaq/ — community language draft
 - Central Tarahumara (Rarámuri): https://bugzzysegal.github.io/bugzzysegal/tar/ — community language draft
+
+
+## Additional national and standard-language editions
+- Montenegrin (Crnogorski): https://bugzzysegal.github.io/bugzzysegal/cnr/
+- Norwegian Nynorsk (Nynorsk): https://bugzzysegal.github.io/bugzzysegal/nn/
+- Latin (Latina): https://bugzzysegal.github.io/bugzzysegal/la/
