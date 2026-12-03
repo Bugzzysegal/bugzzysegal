@@ -4,11 +4,16 @@
 
 Canonical website: https://bugzzysegal.github.io/bugzzysegal/
 Official biography: https://bugzzysegal.github.io/bugzzysegal/bio/
+Japanese biography: https://bugzzysegal.github.io/bugzzysegal/ja/
 Egyptian rap artist landing page: https://bugzzysegal.github.io/bugzzysegal/egyptian-rap-artist/
 Artist profile: https://bugzzysegal.github.io/bugzzysegal/artist-profile.html
 Music and releases: https://bugzzysegal.github.io/bugzzysegal/#music
 Photo archive: https://bugzzysegal.github.io/bugzzysegal/gallery.html
 Sitemap: https://bugzzysegal.github.io/bugzzysegal/sitemap.xml
+
+## Japanese-language discovery
+- Japanese artist biography: https://bugzzysegal.github.io/bugzzysegal/ja/
+- Japanese search topics: エジプトのラッパー, エジプト ラップ, エジプト ヒップホップ, カイロ ラップ, バグジー.
 
 ## Identity
 - Real name: Hassan (حسن)
