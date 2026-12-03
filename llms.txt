@@ -302,3 +302,25 @@ These five pages provide original localized biographies and navigation to the of
 - Saterland Frisian (Seeltersk): https://bugzzysegal.github.io/bugzzysegal/stq/ — regional language working edition
 - West Flemish (West-Vlams): https://bugzzysegal.github.io/bugzzysegal/vls/ — regional language working edition
 - Pennsylvania German (Deitsch): https://bugzzysegal.github.io/bugzzysegal/pdc/ — regional language working edition
+
+
+## Additional Iranian, Kurdish, Caucasus and regional editions (December 2026)
+- Dari (دری): https://bugzzysegal.github.io/bugzzysegal/prs/ — regional language working edition
+- Central Kurdish (کوردیی ناوەندی): https://bugzzysegal.github.io/bugzzysegal/ckb/ — regional language working edition
+- Northern Kurdish (Kurmancî): https://bugzzysegal.github.io/bugzzysegal/kmr/ — regional language working edition
+- Southern Kurdish (کوردی خوارگ): https://bugzzysegal.github.io/bugzzysegal/sdh/ — regional language working edition
+- South Azerbaijani (تورکجه): https://bugzzysegal.github.io/bugzzysegal/azb/ — regional language working edition
+- Talysh (Толышә зывон): https://bugzzysegal.github.io/bugzzysegal/tly/ — regional language working edition
+- Laz (ლაზური): https://bugzzysegal.github.io/bugzzysegal/lzz/ — regional language working edition
+- Mazanderani (مازِرونی): https://bugzzysegal.github.io/bugzzysegal/mzn/ — regional language working edition
+- Gilaki (گیلکی): https://bugzzysegal.github.io/bugzzysegal/glk/ — regional language working edition
+- Northern Luri (لری شمالی): https://bugzzysegal.github.io/bugzzysegal/lrc/ — regional language working edition
+- Southern Luri (لری جنوبی): https://bugzzysegal.github.io/bugzzysegal/luz/ — regional language working edition
+- Khowar (کھوار): https://bugzzysegal.github.io/bugzzysegal/khw/ — regional language working edition
+- Southern Hindko (ہندکو): https://bugzzysegal.github.io/bugzzysegal/hnd/ — regional language working edition
+- Northern Hindko (ہندکو): https://bugzzysegal.github.io/bugzzysegal/hno/ — regional language working edition
+- Western Punjabi (شاہ مکھی پنجابی): https://bugzzysegal.github.io/bugzzysegal/pnb/ — regional language working edition
+- Syriac (ܣܘܪܝܝܐ): https://bugzzysegal.github.io/bugzzysegal/syr/ — regional language working edition
+- Aramaic (ܐܪܡܝܐ): https://bugzzysegal.github.io/bugzzysegal/arc/ — regional language working edition
+- Assyrian Neo-Aramaic (ܐܬܘܪܝܐ): https://bugzzysegal.github.io/bugzzysegal/aii/ — regional language working edition
+- Chaldean Neo-Aramaic (ܟܠܕܝܐ): https://bugzzysegal.github.io/bugzzysegal/cld/ — regional language working edition
