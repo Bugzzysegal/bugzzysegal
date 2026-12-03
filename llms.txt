@@ -187,3 +187,26 @@ These five pages provide original localized biographies and navigation to the of
 - Lower Sorbian (Dolnoserbšćina): https://bugzzysegal.github.io/bugzzysegal/dsb/
 - Upper Sorbian (Hornjoserbšćina): https://bugzzysegal.github.io/bugzzysegal/hsb/
 - Asturian (Asturianu): https://bugzzysegal.github.io/bugzzysegal/ast/
+
+
+## Additional heritage language editions (December 2026)
+- West Frisian (Frysk): https://bugzzysegal.github.io/bugzzysegal/fy/
+- Manx (Gaelg): https://bugzzysegal.github.io/bugzzysegal/gv/
+- Cornish (Kernewek): https://bugzzysegal.github.io/bugzzysegal/kw/
+- Aromanian (Armãneashce): https://bugzzysegal.github.io/bugzzysegal/rup/
+- Rusyn (Русиньскый): https://bugzzysegal.github.io/bugzzysegal/rue/
+- Gagauz (Gagauz dili): https://bugzzysegal.github.io/bugzzysegal/gag/
+- Tatar (Татарча): https://bugzzysegal.github.io/bugzzysegal/tt/
+- Bashkir (Башҡортса): https://bugzzysegal.github.io/bugzzysegal/ba/
+- Chuvash (Чӑвашла): https://bugzzysegal.github.io/bugzzysegal/cv/
+- Ossetian (Ирон): https://bugzzysegal.github.io/bugzzysegal/os/
+- Chechen (Нохчийн мотт): https://bugzzysegal.github.io/bugzzysegal/ce/
+- Ingush (ГӀалгӀай мотт): https://bugzzysegal.github.io/bugzzysegal/inh/
+- Komi (Коми кыв): https://bugzzysegal.github.io/bugzzysegal/kv/
+- Udmurt (Удмурт кыл): https://bugzzysegal.github.io/bugzzysegal/udm/
+- Meadow Mari (Марий йылме): https://bugzzysegal.github.io/bugzzysegal/chm/
+- Yakut (Саха тыла): https://bugzzysegal.github.io/bugzzysegal/sah/
+- Buryat (Буряад хэлэн): https://bugzzysegal.github.io/bugzzysegal/bua/
+- Tuvan (Тыва дыл): https://bugzzysegal.github.io/bugzzysegal/tyv/
+- Altai (Алтай тил): https://bugzzysegal.github.io/bugzzysegal/alt/
+- Sanskrit (संस्कृतम्): https://bugzzysegal.github.io/bugzzysegal/sa/
