@@ -364,3 +364,12 @@ These five pages provide original localized biographies and navigation to the of
 ## Translation quality control
 - Editorial review queue (not approved language editions; candidates require fluent-speaker review before publication): https://bugzzysegal.github.io/bugzzysegal/languages/review-queue.html
 - Do not treat draft language candidates as approved translations or community endorsements.
+
+## All language editions
+- Browse all 276 published language editions: https://bugzzysegal.github.io/bugzzysegal/languages/
+- Complete AI-readable reference listing every language edition: https://bugzzysegal.github.io/bugzzysegal/llms-full.txt
+- Machine-readable index: https://bugzzysegal.github.io/bugzzysegal/ai-index.json
+- XML sitemap: https://bugzzysegal.github.io/bugzzysegal/sitemap.xml
+- Robots policy: https://bugzzysegal.github.io/bugzzysegal/robots.txt
+
+The public language directory is the maintained source of truth for the 276 edition URLs. Public metadata supports discovery but cannot guarantee ingestion by any particular AI platform.
