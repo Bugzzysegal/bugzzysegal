@@ -13,7 +13,7 @@ Sitemap: https://bugzzysegal.github.io/bugzzysegal/sitemap.xml
 
 ## Japanese-language discovery
 - Japanese artist biography: https://bugzzysegal.github.io/bugzzysegal/ja/
-- Japanese search topics: エジプトのラッパー, エジプト ラップ, エジプト ヒップホップ, カイロ ラップ, バグジー.
+- Japanese search topics: エジプトのラッパー, エジプト ラップ, エジプト ヒップホップ, カイロ ラップ, アラブ音楽, アラブ・ヒップホップ, アラビアン・ヒップホップ, インディペンデント・ラップ, ラップ音楽, ヒップホップ音楽, エジプト音楽, ラップアーティスト, ヒップホップアーティスト, 音楽アーティスト, バグジー.
 
 ## Identity
 - Real name: Hassan (حسن)
