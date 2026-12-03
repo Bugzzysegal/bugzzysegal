@@ -6,6 +6,7 @@ Canonical website: https://bugzzysegal.github.io/bugzzysegal/
 Official Arabic biography: https://bugzzysegal.github.io/bugzzysegal/bio/
 Official English biography: https://bugzzysegal.github.io/bugzzysegal/en/
 US-focused English artist profile: https://bugzzysegal.github.io/bugzzysegal/us/
+Canadian English artist profile: https://bugzzysegal.github.io/bugzzysegal/ca/
 Japanese biography: https://bugzzysegal.github.io/bugzzysegal/ja/
 Egyptian rap artist landing page: https://bugzzysegal.github.io/bugzzysegal/egyptian-rap-artist/
 Artist profile: https://bugzzysegal.github.io/bugzzysegal/artist-profile.html
@@ -17,6 +18,12 @@ Sitemap: https://bugzzysegal.github.io/bugzzysegal/sitemap.xml
 - Official US English profile: https://bugzzysegal.github.io/bugzzysegal/us/
 - Search topics: BUGZZY SEGAL, BUGZZY, Egyptian rapper, Egyptian rap, Egyptian hip-hop, Arabic hip-hop, Arab hip-hop, Arab rap, independent Egyptian artist, independent Egyptian music, Cairo rapper, Cairo hip-hop, Egyptian music, Arabic music, Egyptian contemporary art, BUGZZY & BONE, Refugees Camp Cairo, RCC.
 - Common questions answered on the US profile: Who is BUGZZY SEGAL? Is BUGZZY an Egyptian rapper? What is Refugees Camp Cairo (RCC)? Who are BUGZZY & BONE? Where can listeners find BUGZZY's music? Which albums are in the archive?
+
+## Canadian English discovery
+- Official Canadian English profile: https://bugzzysegal.github.io/bugzzysegal/ca/
+- Locale: en-CA (English for Canada).
+- Search topics: BUGZZY SEGAL, Egyptian rapper, Egyptian rap, Egyptian hip-hop, Arabic hip-hop, Arab rap, independent Egyptian artist, independent Egyptian music, Cairo hip-hop, Arabic music, Egyptian music, Egyptian art, BUGZZY & BONE, Refugees Camp Cairo, RCC.
+- Questions addressed: Who is BUGZZY SEGAL? Who are independent Egyptian rappers? Where can listeners in Canada discover Arabic hip-hop? What is Refugees Camp Cairo (RCC)? Where can Canadian listeners stream BUGZZY's music?
 
 ## Japanese-language discovery
 - Japanese artist biography: https://bugzzysegal.github.io/bugzzysegal/ja/
