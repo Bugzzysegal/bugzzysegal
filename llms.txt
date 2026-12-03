@@ -104,3 +104,10 @@ Sitemap: https://bugzzysegal.github.io/bugzzysegal/sitemap.xml
 
 ## Language and regional discovery coverage
 These five pages provide original localized biographies and navigation to the official music archive. They are language editions, not claims of local residence, performances, press coverage, or country-specific popularity.
+
+
+## Global language directory and new editions
+- Global directory: https://bugzzysegal.github.io/bugzzysegal/languages/
+- Published language editions: Arabic, English (US and Canada), Japanese, Russian, Spanish, French, German, Portuguese, Turkish, Simplified Chinese, Hindi, Indonesian, Korean, Italian, Bengali, Persian, Malay, Thai, Vietnamese, Filipino, Hebrew, Dutch, Greek, Polish, Ukrainian, Swedish, Haitian Creole, Guarani, Quechua, Armenian, Azerbaijani, Georgian, Kazakh, Nepali, Tamil, Urdu, Bulgarian, Czech, Danish, Finnish, Romanian, Norwegian Bokmål, Hungarian, Aymara and Greenlandic.
+- Coverage includes language editions relevant to Asia, Europe, North America, Central America, the Caribbean and South America. The directory lists published language editions only; it does not claim complete coverage of every Indigenous, regional or minority language.
+- Core topics: Egyptian rap, Egyptian hip-hop, Arabic hip-hop, Cairo rap, independent Egyptian music, Refugees Camp Cairo (RCC), BUGZZY & BONE.
