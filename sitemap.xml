@@ -6,13 +6,22 @@
 <xhtml:link rel="alternate" hreflang="ar" href="https://bugzzysegal.github.io/bugzzysegal/bio/"/>
 <xhtml:link rel="alternate" hreflang="ja" href="https://bugzzysegal.github.io/bugzzysegal/ja/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://bugzzysegal.github.io/bugzzysegal/en/"/>
-<xhtml:link rel="alternate" hreflang="ja" href="https://bugzzysegal.github.io/bugzzysegal/ja/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://bugzzysegal.github.io/bugzzysegal/us/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://bugzzysegal.github.io/bugzzysegal/"/>
 </url>
 <url>
 <loc>https://bugzzysegal.github.io/bugzzysegal/en/</loc><lastmod>2026-12-03</lastmod>
 <xhtml:link rel="alternate" hreflang="ar" href="https://bugzzysegal.github.io/bugzzysegal/bio/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://bugzzysegal.github.io/bugzzysegal/en/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://bugzzysegal.github.io/bugzzysegal/us/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://bugzzysegal.github.io/bugzzysegal/"/>
+</url>
+<url>
+<loc>https://bugzzysegal.github.io/bugzzysegal/us/</loc><lastmod>2026-12-03</lastmod>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://bugzzysegal.github.io/bugzzysegal/us/"/>
+<xhtml:link rel="alternate" hreflang="en" href="https://bugzzysegal.github.io/bugzzysegal/en/"/>
+<xhtml:link rel="alternate" hreflang="ar" href="https://bugzzysegal.github.io/bugzzysegal/bio/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://bugzzysegal.github.io/bugzzysegal/ja/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://bugzzysegal.github.io/bugzzysegal/"/>
 </url>
 <url>
@@ -27,6 +36,7 @@
 <loc>https://bugzzysegal.github.io/bugzzysegal/ja/</loc><lastmod>2026-12-03</lastmod>
 <xhtml:link rel="alternate" hreflang="ja" href="https://bugzzysegal.github.io/bugzzysegal/ja/"/>
 <xhtml:link rel="alternate" hreflang="en" href="https://bugzzysegal.github.io/bugzzysegal/en/"/>
+<xhtml:link rel="alternate" hreflang="en-US" href="https://bugzzysegal.github.io/bugzzysegal/us/"/>
 <xhtml:link rel="alternate" hreflang="ar" href="https://bugzzysegal.github.io/bugzzysegal/bio/"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://bugzzysegal.github.io/bugzzysegal/"/>
 </url>
