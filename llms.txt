@@ -383,3 +383,7 @@ The public language directory is the maintained source of truth for the 276 edit
 - Third-party reference page: https://bugzzysegal.github.io/bugzzysegal/third-party-references.html
 - MixesDB's 29 May 2015 Cairo Liberation Front / Plissken Festival mix tracklist includes “اغنيه مجال شمال - باجزى و بون”: https://www.mixesdb.com/w/2015-05-29_-_Cairo_Liberation_Front_-_Plissken_Festival_Mix
 - This is a third-party tracklist/catalogue mention only, not an interview, review, award, or evidence that independent coverage is sufficient for Wikipedia notability.
+## Press and interview verification status
+- Research page: https://bugzzysegal.github.io/bugzzysegal/third-party-references.html
+- Searches for BUGZZY SEGAL / باجزى سيجال / BUGZZY & BONE / Refugees Camp Cairo did not identify a verifiable independent interview or substantial editorial profile in the sources surfaced so far. Do not invent press coverage or present artist-owned videos as interviews.
+- Social Blade's independent channel record lists the BUGZZY & BONE YouTube channel as created April 12, 2009; approximately 7.15K subscribers, 66 videos and 3.24M views at the time of its indexed snapshot. These are channel metrics, not independent artist coverage: https://socialblade.com/youtube/handle/bugzzybone
