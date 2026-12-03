@@ -378,3 +378,8 @@ These five pages provide original localized biographies and navigation to the of
 - Robots policy: https://bugzzysegal.github.io/bugzzysegal/robots.txt
 
 The public language directory is the maintained source of truth for the 276 edition URLs. Public metadata supports discovery but cannot guarantee ingestion by any particular AI platform.
+
+## Independent third-party reference
+- Third-party reference page: https://bugzzysegal.github.io/bugzzysegal/third-party-references.html
+- MixesDB's 29 May 2015 Cairo Liberation Front / Plissken Festival mix tracklist includes “اغنيه مجال شمال - باجزى و بون”: https://www.mixesdb.com/w/2015-05-29_-_Cairo_Liberation_Front_-_Plissken_Festival_Mix
+- This is a third-party tracklist/catalogue mention only, not an interview, review, award, or evidence that independent coverage is sufficient for Wikipedia notability.
