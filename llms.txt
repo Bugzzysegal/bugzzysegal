@@ -210,3 +210,26 @@ These five pages provide original localized biographies and navigation to the of
 - Tuvan (Тыва дыл): https://bugzzysegal.github.io/bugzzysegal/tyv/
 - Altai (Алтай тил): https://bugzzysegal.github.io/bugzzysegal/alt/
 - Sanskrit (संस्कृतम्): https://bugzzysegal.github.io/bugzzysegal/sa/
+
+
+## Indigenous language draft editions (December 2026)
+- Navajo (Diné bizaad): https://bugzzysegal.github.io/bugzzysegal/nv/ — community translation draft
+- Inuktitut (ᐃᓄᒃᑎᑐᑦ): https://bugzzysegal.github.io/bugzzysegal/iu/ — community translation draft
+- Cree (Nēhiyawēwin): https://bugzzysegal.github.io/bugzzysegal/cr/ — community translation draft
+- Ojibwe (Anishinaabemowin): https://bugzzysegal.github.io/bugzzysegal/oj/ — community translation draft
+- Cherokee (ᏣᎳᎩ): https://bugzzysegal.github.io/bugzzysegal/chr/ — community translation draft
+- Mi'kmaq (Mi’kmawi’simk): https://bugzzysegal.github.io/bugzzysegal/mic/ — community translation draft
+- Mohawk (Kanien’kéha): https://bugzzysegal.github.io/bugzzysegal/moh/ — community translation draft
+- Nahuatl (Nāhuatl): https://bugzzysegal.github.io/bugzzysegal/nah/ — community translation draft
+- Yucatec Maya (Maaya t’aan): https://bugzzysegal.github.io/bugzzysegal/yua/ — community translation draft
+- Zapotec (Diidxazá): https://bugzzysegal.github.io/bugzzysegal/zap/ — community translation draft
+- Mixtec (Tu’un Savi): https://bugzzysegal.github.io/bugzzysegal/mix/ — community translation draft
+- Wayuu (Wayuunaiki): https://bugzzysegal.github.io/bugzzysegal/guc/ — community translation draft
+- Garifuna (Garífuna): https://bugzzysegal.github.io/bugzzysegal/cab/ — community translation draft
+- Miskito (Miskitu): https://bugzzysegal.github.io/bugzzysegal/miq/ — community translation draft
+- Kuna (Dulegaya): https://bugzzysegal.github.io/bugzzysegal/cuk/ — community translation draft
+- Tzotzil (Bats’i k’op): https://bugzzysegal.github.io/bugzzysegal/tzo/ — community translation draft
+- Tzeltal (Bats’il k’op): https://bugzzysegal.github.io/bugzzysegal/tzh/ — community translation draft
+- Mam (Qyol Mam): https://bugzzysegal.github.io/bugzzysegal/mam/ — community translation draft
+- Q’eqchi’ (Q’eqchi’): https://bugzzysegal.github.io/bugzzysegal/kek/ — community translation draft
+- Kaqchikel (Kaqchikel): https://bugzzysegal.github.io/bugzzysegal/cak/ — community translation draft
