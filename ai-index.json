@@ -1,0 +1,1174 @@
+{
+  "name": "BUGZZY SEGAL — Official Artist Archive",
+  "canonical_url": "https://bugzzysegal.github.io/bugzzysegal/",
+  "description": "Official multilingual artist archive for BUGZZY SEGAL (BUGZZY / باجزى), BUGZZY & BONE, and Refugees Camp Cairo (RCC).",
+  "directory_url": "https://bugzzysegal.github.io/bugzzysegal/languages/",
+  "llms_txt": "https://bugzzysegal.github.io/bugzzysegal/llms.txt",
+  "llms_full": "https://bugzzysegal.github.io/bugzzysegal/llms-full.txt",
+  "sitemap": "https://bugzzysegal.github.io/bugzzysegal/sitemap.xml",
+  "robots": "https://bugzzysegal.github.io/bugzzysegal/robots.txt",
+  "language_edition_count": 276,
+  "language_editions": [
+    {
+      "language": "العربية",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ar/"
+    },
+    {
+      "language": "English",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/en/"
+    },
+    {
+      "language": "日本語",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ja/"
+    },
+    {
+      "language": "Русский",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ru/"
+    },
+    {
+      "language": "Türkçe",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/tr/"
+    },
+    {
+      "language": "简体中文",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/zh/"
+    },
+    {
+      "language": "हिन्दी",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/hi/"
+    },
+    {
+      "language": "Bahasa Indonesia",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/id/"
+    },
+    {
+      "language": "한국어",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ko/"
+    },
+    {
+      "language": "বাংলা",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/bn/"
+    },
+    {
+      "language": "فارسی",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/fa/"
+    },
+    {
+      "language": "Bahasa Melayu",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ms/"
+    },
+    {
+      "language": "ภาษาไทย",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/th/"
+    },
+    {
+      "language": "Tiếng Việt",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/vi/"
+    },
+    {
+      "language": "Filipino",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/tl/"
+    },
+    {
+      "language": "עברית",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/he/"
+    },
+    {
+      "language": "Հայերեն",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/hy/"
+    },
+    {
+      "language": "Azərbaycanca",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/az/"
+    },
+    {
+      "language": "ქართული",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ka/"
+    },
+    {
+      "language": "Қазақша",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/kk/"
+    },
+    {
+      "language": "नेपाली",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ne/"
+    },
+    {
+      "language": "தமிழ்",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ta/"
+    },
+    {
+      "language": "اردو",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ur/"
+    },
+    {
+      "language": "Español",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/es/"
+    },
+    {
+      "language": "Français",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/fr/"
+    },
+    {
+      "language": "Deutsch",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/de/"
+    },
+    {
+      "language": "Português",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/pt/"
+    },
+    {
+      "language": "Italiano",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/it/"
+    },
+    {
+      "language": "Nederlands",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/nl/"
+    },
+    {
+      "language": "Ελληνικά",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/el/"
+    },
+    {
+      "language": "Polski",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/pl/"
+    },
+    {
+      "language": "Українська",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/uk/"
+    },
+    {
+      "language": "Svenska",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/sv/"
+    },
+    {
+      "language": "Български",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/bg/"
+    },
+    {
+      "language": "Čeština",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/cs/"
+    },
+    {
+      "language": "Dansk",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/da/"
+    },
+    {
+      "language": "Suomi",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/fi/"
+    },
+    {
+      "language": "Română",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ro/"
+    },
+    {
+      "language": "Norsk bokmål",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/nb/"
+    },
+    {
+      "language": "Magyar",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/hu/"
+    },
+    {
+      "language": "English (US)",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/en-US/"
+    },
+    {
+      "language": "English (Canada)",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/en-CA/"
+    },
+    {
+      "language": "Kreyòl ayisyen",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ht/"
+    },
+    {
+      "language": "Kalaallisut",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/kl/"
+    },
+    {
+      "language": "Avañe’ẽ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/gn/"
+    },
+    {
+      "language": "Runa Simi",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/qu/"
+    },
+    {
+      "language": "Aymar aru",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ay/"
+    },
+    {
+      "language": "Монгол",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/mn/"
+    },
+    {
+      "language": "မြန်မာ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/my/"
+    },
+    {
+      "language": "ភាសាខ្មែរ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/km/"
+    },
+    {
+      "language": "ລາວ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/lo/"
+    },
+    {
+      "language": "සිංහල",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/si/"
+    },
+    {
+      "language": "Кыргызча",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ky/"
+    },
+    {
+      "language": "Тоҷикӣ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/tg/"
+    },
+    {
+      "language": "Türkmençe",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/tk/"
+    },
+    {
+      "language": "Shqip",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/sq/"
+    },
+    {
+      "language": "Hrvatski",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/hr/"
+    },
+    {
+      "language": "Српски",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/sr/"
+    },
+    {
+      "language": "Slovenčina",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/sk/"
+    },
+    {
+      "language": "Slovenščina",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/sl/"
+    },
+    {
+      "language": "Gaeilge",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ga/"
+    },
+    {
+      "language": "Euskara",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/eu/"
+    },
+    {
+      "language": "ਪੰਜਾਬੀ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/pa/"
+    },
+    {
+      "language": "తెలుగు",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/te/"
+    },
+    {
+      "language": "മലയാളം",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ml/"
+    },
+    {
+      "language": "ಕನ್ನಡ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/kn/"
+    },
+    {
+      "language": "ગુજરાતી",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/gu/"
+    },
+    {
+      "language": "मराठी",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/mr/"
+    },
+    {
+      "language": "অসমীয়া",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/as/"
+    },
+    {
+      "language": "ଓଡ଼ିଆ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/or/"
+    },
+    {
+      "language": "پښتو",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ps/"
+    },
+    {
+      "language": "Oʻzbekcha",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/uz/"
+    },
+    {
+      "language": "Eesti keel",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/et/"
+    },
+    {
+      "language": "Latviešu",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/lv/"
+    },
+    {
+      "language": "Lietuvių",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/lt/"
+    },
+    {
+      "language": "Malti",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/mt/"
+    },
+    {
+      "language": "Íslenska",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/is/"
+    },
+    {
+      "language": "Македонски",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/mk/"
+    },
+    {
+      "language": "Беларуская",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/be/"
+    },
+    {
+      "language": "Bosanski",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/bs/"
+    },
+    {
+      "language": "Lëtzebuergesch",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/lb/"
+    },
+    {
+      "language": "Cymraeg",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/cy/"
+    },
+    {
+      "language": "Føroyskt",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/fo/"
+    },
+    {
+      "language": "Gàidhlig",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/gd/"
+    },
+    {
+      "language": "Galego",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/gl/"
+    },
+    {
+      "language": "Papiamento",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/pap/"
+    },
+    {
+      "language": "Mapudungun",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/arn/"
+    },
+    {
+      "language": "Kʼicheʼ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/quc/"
+    },
+    {
+      "language": "سنڌي",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/sd/"
+    },
+    {
+      "language": "کٲشُر",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ks/"
+    },
+    {
+      "language": "डोगरी",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/doi/"
+    },
+    {
+      "language": "मैथिली",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/mai/"
+    },
+    {
+      "language": "ᱥᱟᱱᱛᱟᱲᱤ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/sat/"
+    },
+    {
+      "language": "कोंकणी",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/kok/"
+    },
+    {
+      "language": "মেইতেই",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/mni/"
+    },
+    {
+      "language": "बड़ो",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/brx/"
+    },
+    {
+      "language": "भोजपुरी",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/bho/"
+    },
+    {
+      "language": "राजस्थानी",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/raj/"
+    },
+    {
+      "language": "ತುಳು",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/tcy/"
+    },
+    {
+      "language": "Basa Jawa",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/jv/"
+    },
+    {
+      "language": "Basa Sunda",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/su/"
+    },
+    {
+      "language": "Bahsa Acèh",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ace/"
+    },
+    {
+      "language": "Basa Madhurâ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/mad/"
+    },
+    {
+      "language": "Basa Bali",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ban/"
+    },
+    {
+      "language": "Baso Minangkabau",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/min/"
+    },
+    {
+      "language": "Sinugboanon",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ceb/"
+    },
+    {
+      "language": "Ilokano",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ilo/"
+    },
+    {
+      "language": "Ilonggo",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/hil/"
+    },
+    {
+      "language": "Winaray",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/war/"
+    },
+    {
+      "language": "Kapampángan",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/pam/"
+    },
+    {
+      "language": "Tetun",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/tet/"
+    },
+    {
+      "language": "རྫོང་ཁ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/dz/"
+    },
+    {
+      "language": "བོད་སྐད",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/bo/"
+    },
+    {
+      "language": "ئۇيغۇرچە",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ug/"
+    },
+    {
+      "language": "Cuengh",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/za/"
+    },
+    {
+      "language": "လိၵ်ႈတႆး",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/shn/"
+    },
+    {
+      "language": "粵語",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/yue/"
+    },
+    {
+      "language": "Brezhoneg",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/bre/"
+    },
+    {
+      "language": "Occitan",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/oc/"
+    },
+    {
+      "language": "Corsu",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/co/"
+    },
+    {
+      "language": "Sardu",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/sc/"
+    },
+    {
+      "language": "Furlan",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/fur/"
+    },
+    {
+      "language": "Rumantsch",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/rm/"
+    },
+    {
+      "language": "ייִדיש",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/yi/"
+    },
+    {
+      "language": "Romani čhib",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/rom/"
+    },
+    {
+      "language": "Kaszëbsczi",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/csb/"
+    },
+    {
+      "language": "Dolnoserbšćina",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/dsb/"
+    },
+    {
+      "language": "Hornjoserbšćina",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/hsb/"
+    },
+    {
+      "language": "Asturianu",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ast/"
+    },
+    {
+      "language": "Frysk",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/fy/"
+    },
+    {
+      "language": "Gaelg",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/gv/"
+    },
+    {
+      "language": "Kernewek",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/kw/"
+    },
+    {
+      "language": "Armãneashce",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/rup/"
+    },
+    {
+      "language": "Русиньскый",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/rue/"
+    },
+    {
+      "language": "Gagauz dili",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/gag/"
+    },
+    {
+      "language": "Татарча",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/tt/"
+    },
+    {
+      "language": "Башҡортса",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ba/"
+    },
+    {
+      "language": "Чӑвашла",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/cv/"
+    },
+    {
+      "language": "Ирон",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/os/"
+    },
+    {
+      "language": "Нохчийн мотт",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ce/"
+    },
+    {
+      "language": "ГӀалгӀай мотт",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/inh/"
+    },
+    {
+      "language": "Коми кыв",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/kv/"
+    },
+    {
+      "language": "Удмурт кыл",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/udm/"
+    },
+    {
+      "language": "Марий йылме",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/chm/"
+    },
+    {
+      "language": "Саха тыла",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/sah/"
+    },
+    {
+      "language": "Буряад хэлэн",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/bua/"
+    },
+    {
+      "language": "Тыва дыл",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/tyv/"
+    },
+    {
+      "language": "Алтай тил",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/alt/"
+    },
+    {
+      "language": "संस्कृतम्",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/sa/"
+    },
+    {
+      "language": "Diné bizaad",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/nv/"
+    },
+    {
+      "language": "ᐃᓄᒃᑎᑐᑦ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/iu/"
+    },
+    {
+      "language": "Nēhiyawēwin",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/cr/"
+    },
+    {
+      "language": "Anishinaabemowin",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/oj/"
+    },
+    {
+      "language": "ᏣᎳᎩ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/chr/"
+    },
+    {
+      "language": "Mi’kmawi’simk",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/mic/"
+    },
+    {
+      "language": "Kanien’kéha",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/moh/"
+    },
+    {
+      "language": "Nāhuatl",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/nah/"
+    },
+    {
+      "language": "Maaya t’aan",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/yua/"
+    },
+    {
+      "language": "Diidxazá",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/zap/"
+    },
+    {
+      "language": "Tu’un Savi",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/mix/"
+    },
+    {
+      "language": "Wayuunaiki",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/guc/"
+    },
+    {
+      "language": "Garífuna",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/cab/"
+    },
+    {
+      "language": "Miskitu",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/miq/"
+    },
+    {
+      "language": "Dulegaya",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/cuk/"
+    },
+    {
+      "language": "Bats’i k’op",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/tzo/"
+    },
+    {
+      "language": "Bats’il k’op",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/tzh/"
+    },
+    {
+      "language": "Qyol Mam",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/mam/"
+    },
+    {
+      "language": "Q’eqchi’",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/kek/"
+    },
+    {
+      "language": "Kaqchikel",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/cak/"
+    },
+    {
+      "language": "Лезги чӀал",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/lez/"
+    },
+    {
+      "language": "МагӀарул мацӀ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/av/"
+    },
+    {
+      "language": "Дарган мез",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/dar/"
+    },
+    {
+      "language": "Адыгэбзэ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/kbd/"
+    },
+    {
+      "language": "Адыгабзэ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ady/"
+    },
+    {
+      "language": "Аҧсшәа",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ab/"
+    },
+    {
+      "language": "Qırımtatar tili",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/crh/"
+    },
+    {
+      "language": "Къарачай-малкъар тил",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/krc/"
+    },
+    {
+      "language": "Эрзянь кель",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/myv/"
+    },
+    {
+      "language": "Мокшень кяль",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/mdf/"
+    },
+    {
+      "language": "Vepsän kel’",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/vep/"
+    },
+    {
+      "language": "Līvõ kēļ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/liv/"
+    },
+    {
+      "language": "Võro kiil",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/vro/"
+    },
+    {
+      "language": "Davvisámegiella",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/se/"
+    },
+    {
+      "language": "Julevsámegiella",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/smj/"
+    },
+    {
+      "language": "Åarjelsaemien gïele",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/sma/"
+    },
+    {
+      "language": "Nuõrttsääʹmǩiõll",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/sms/"
+    },
+    {
+      "language": "Anarâškielâ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/smn/"
+    },
+    {
+      "language": "Ladin",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/lld/"
+    },
+    {
+      "language": "Ligure",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/lij/"
+    },
+    {
+      "language": "Piemontèis",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/pms/"
+    },
+    {
+      "language": "Lombard",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/lmo/"
+    },
+    {
+      "language": "Emiliàn-Rumagnòl",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/eml/"
+    },
+    {
+      "language": "Napulitano",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/nap/"
+    },
+    {
+      "language": "Sicilianu",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/scn/"
+    },
+    {
+      "language": "Vèneto",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/vec/"
+    },
+    {
+      "language": "Aragonés",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/an/"
+    },
+    {
+      "language": "Estremeñu",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ext/"
+    },
+    {
+      "language": "Mirandés",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/mwl/"
+    },
+    {
+      "language": "Arpitan",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/frp/"
+    },
+    {
+      "language": "Frasch",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/frr/"
+    },
+    {
+      "language": "Plattdüütsch",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/nds/"
+    },
+    {
+      "language": "अवधी",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/awa/"
+    },
+    {
+      "language": "छत्तीसगढ़ी",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/hne/"
+    },
+    {
+      "language": "मगही",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/mag/"
+    },
+    {
+      "language": "हरियाणवी",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/bgc/"
+    },
+    {
+      "language": "मारवाड़ी",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/mwr/"
+    },
+    {
+      "language": "कन्नौजी",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/bjj/"
+    },
+    {
+      "language": "डोटेली",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/dty/"
+    },
+    {
+      "language": "ꠍꠤꠟꠐꠤ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/syl/"
+    },
+    {
+      "language": "চাটগাঁইয়া",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ctg/"
+    },
+    {
+      "language": "روهنجیا",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/rhg/"
+    },
+    {
+      "language": "بلوچی",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/bal/"
+    },
+    {
+      "language": "براہوئی",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/brh/"
+    },
+    {
+      "language": "بلتی",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/bft/"
+    },
+    {
+      "language": "ݜݨیا",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/scl/"
+    },
+    {
+      "language": "سرائیکی",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/skr/"
+    },
+    {
+      "language": "Basa Banjar",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/bjn/"
+    },
+    {
+      "language": "Basa Ugi",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/bug/"
+    },
+    {
+      "language": "Basa Mangkasara",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/mak/"
+    },
+    {
+      "language": "Basa Sasak",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/sas/"
+    },
+    {
+      "language": "Basê Rejang",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/rej/"
+    },
+    {
+      "language": "Bahasa Hulontalo",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/gor/"
+    },
+    {
+      "language": "Bikol Central",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/bcl/"
+    },
+    {
+      "language": "Pangasinan",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/pag/"
+    },
+    {
+      "language": "Chavacano",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/cbk/"
+    },
+    {
+      "language": "Scots",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/sco/"
+    },
+    {
+      "language": "Ślōnski",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/szl/"
+    },
+    {
+      "language": "Schwiizerdütsch",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/gsw/"
+    },
+    {
+      "language": "Boarisch",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/bar/"
+    },
+    {
+      "language": "Seeltersk",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/stq/"
+    },
+    {
+      "language": "West-Vlams",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/vls/"
+    },
+    {
+      "language": "Deitsch",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/pdc/"
+    },
+    {
+      "language": "دری",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/prs/"
+    },
+    {
+      "language": "کوردیی ناوەندی",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ckb/"
+    },
+    {
+      "language": "Kurmancî",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/kmr/"
+    },
+    {
+      "language": "کوردی خوارگ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/sdh/"
+    },
+    {
+      "language": "تورکجه",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/azb/"
+    },
+    {
+      "language": "Толышә зывон",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/tly/"
+    },
+    {
+      "language": "ლაზური",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/lzz/"
+    },
+    {
+      "language": "مازِرونی",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/mzn/"
+    },
+    {
+      "language": "گیلکی",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/glk/"
+    },
+    {
+      "language": "لری شمالی",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/lrc/"
+    },
+    {
+      "language": "لری جنوبی",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/luz/"
+    },
+    {
+      "language": "کھوار",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/khw/"
+    },
+    {
+      "language": "ہندکو",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/hnd/"
+    },
+    {
+      "language": "ہندکو",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/hno/"
+    },
+    {
+      "language": "شاہ مکھی پنجابی",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/pnb/"
+    },
+    {
+      "language": "ܣܘܪܝܝܐ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/syr/"
+    },
+    {
+      "language": "ܐܪܡܝܐ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/arc/"
+    },
+    {
+      "language": "ܐܬܘܪܝܐ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/aii/"
+    },
+    {
+      "language": "ܟܠܕܝܐ",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/cld/"
+    },
+    {
+      "language": "Asháninka",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/cni/"
+    },
+    {
+      "language": "Shipibo-Konibo",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/shp/"
+    },
+    {
+      "language": "Shuar chicham",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/jiv/"
+    },
+    {
+      "language": "Ese Ejja",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ese/"
+    },
+    {
+      "language": "Cavineña",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/cav/"
+    },
+    {
+      "language": "Nasa Yuwe",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/pbb/"
+    },
+    {
+      "language": "Qom l’aqtaqa",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/tob/"
+    },
+    {
+      "language": "Cha’palaa",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/cbi/"
+    },
+    {
+      "language": "Awa Pit",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/kwi/"
+    },
+    {
+      "language": "Ayuujk",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/mco/"
+    },
+    {
+      "language": "Tu’un Savi",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/miy/"
+    },
+    {
+      "language": "Jñatrjo",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/maz/"
+    },
+    {
+      "language": "Hñähñu",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/otm/"
+    },
+    {
+      "language": "Hñähñu",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/ote/"
+    },
+    {
+      "language": "Tsa köw",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/chj/"
+    },
+    {
+      "language": "Cha’ jna’a",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/cly/"
+    },
+    {
+      "language": "Cha’ jna’a",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/cya/"
+    },
+    {
+      "language": "Enna",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/mau/"
+    },
+    {
+      "language": "Yoeme",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/yaq/"
+    },
+    {
+      "language": "Rarámuri",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/tar/"
+    },
+    {
+      "language": "Crnogorski",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/cnr/"
+    },
+    {
+      "language": "Nynorsk",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/nn/"
+    },
+    {
+      "language": "Latina",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/la/"
+    },
+    {
+      "language": "ދިވެހި",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/dv/"
+    },
+    {
+      "language": "Català",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/catalan/"
+    }
+  ],
+  "primary_pages": [
+    {
+      "label": "Arabic biography",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/bio/"
+    },
+    {
+      "label": "English biography",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/en/"
+    },
+    {
+      "label": "Artist profile",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/artist-profile.html"
+    },
+    {
+      "label": "Music archive",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/#music"
+    },
+    {
+      "label": "Photo archive",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/gallery.html"
+    },
+    {
+      "label": "Egyptian rap artist",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/egyptian-rap-artist/"
+    },
+    {
+      "label": "Language directory",
+      "url": "https://bugzzysegal.github.io/bugzzysegal/languages/"
+    }
+  ],
+  "official_channels": [
+    {
+      "name": "YouTube",
+      "url": "https://youtube.com/@bugzzybone"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/@bugzzysegal"
+    },
+    {
+      "name": "SoundCloud",
+      "url": "https://on.soundcloud.com/oFn58Wu8c6yG38MoWH"
+    },
+    {
+      "name": "ReverbNation — RCC",
+      "url": "https://legacy.reverbnation.com/refugeescampcairo"
+    },
+    {
+      "name": "Myspace — RCC",
+      "url": "https://myspace.com/generalrccrefugees2000"
+    },
+    {
+      "name": "Flickr archive",
+      "url": "https://flic.kr/ps/2Ztfqz"
+    }
+  ],
+  "discovery_note": "This index is publicly crawlable metadata. It does not imply submission to, ingestion by, endorsement from, or guaranteed inclusion in every search engine or AI system. Language-page translation quality should be independently reviewed."
+}
