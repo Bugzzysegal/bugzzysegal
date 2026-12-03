@@ -233,3 +233,38 @@ These five pages provide original localized biographies and navigation to the of
 - Mam (Qyol Mam): https://bugzzysegal.github.io/bugzzysegal/mam/ — community translation draft
 - Q’eqchi’ (Q’eqchi’): https://bugzzysegal.github.io/bugzzysegal/kek/ — community translation draft
 - Kaqchikel (Kaqchikel): https://bugzzysegal.github.io/bugzzysegal/cak/ — community translation draft
+
+
+## Additional regional language editions (December 2026)
+- Lezgian (Лезги чӀал): https://bugzzysegal.github.io/bugzzysegal/lez/ — regional language working edition
+- Avar (МагӀарул мацӀ): https://bugzzysegal.github.io/bugzzysegal/av/ — regional language working edition
+- Dargwa (Дарган мез): https://bugzzysegal.github.io/bugzzysegal/dar/ — regional language working edition
+- Kabardian (Адыгэбзэ): https://bugzzysegal.github.io/bugzzysegal/kbd/ — regional language working edition
+- Adyghe (Адыгабзэ): https://bugzzysegal.github.io/bugzzysegal/ady/ — regional language working edition
+- Abkhaz (Аҧсшәа): https://bugzzysegal.github.io/bugzzysegal/ab/ — regional language working edition
+- Crimean Tatar (Qırımtatar tili): https://bugzzysegal.github.io/bugzzysegal/crh/ — regional language working edition
+- Karachay-Balkar (Къарачай-малкъар тил): https://bugzzysegal.github.io/bugzzysegal/krc/ — regional language working edition
+- Erzya (Эрзянь кель): https://bugzzysegal.github.io/bugzzysegal/myv/ — regional language working edition
+- Moksha (Мокшень кяль): https://bugzzysegal.github.io/bugzzysegal/mdf/ — regional language working edition
+- Veps (Vepsän kel’): https://bugzzysegal.github.io/bugzzysegal/vep/ — regional language working edition
+- Livonian (Līvõ kēļ): https://bugzzysegal.github.io/bugzzysegal/liv/ — regional language working edition
+- Võro (Võro kiil): https://bugzzysegal.github.io/bugzzysegal/vro/ — regional language working edition
+- Northern Sami (Davvisámegiella): https://bugzzysegal.github.io/bugzzysegal/se/ — regional language working edition
+- Lule Sami (Julevsámegiella): https://bugzzysegal.github.io/bugzzysegal/smj/ — regional language working edition
+- Southern Sami (Åarjelsaemien gïele): https://bugzzysegal.github.io/bugzzysegal/sma/ — regional language working edition
+- Skolt Sami (Nuõrttsääʹmǩiõll): https://bugzzysegal.github.io/bugzzysegal/sms/ — regional language working edition
+- Inari Sami (Anarâškielâ): https://bugzzysegal.github.io/bugzzysegal/smn/ — regional language working edition
+- Ladin (Ladin): https://bugzzysegal.github.io/bugzzysegal/lld/ — regional language working edition
+- Ligurian (Ligure): https://bugzzysegal.github.io/bugzzysegal/lij/ — regional language working edition
+- Piedmontese (Piemontèis): https://bugzzysegal.github.io/bugzzysegal/pms/ — regional language working edition
+- Lombard (Lombard): https://bugzzysegal.github.io/bugzzysegal/lmo/ — regional language working edition
+- Emilian-Romagnol (Emiliàn-Rumagnòl): https://bugzzysegal.github.io/bugzzysegal/eml/ — regional language working edition
+- Neapolitan (Napulitano): https://bugzzysegal.github.io/bugzzysegal/nap/ — regional language working edition
+- Sicilian (Sicilianu): https://bugzzysegal.github.io/bugzzysegal/scn/ — regional language working edition
+- Venetian (Vèneto): https://bugzzysegal.github.io/bugzzysegal/vec/ — regional language working edition
+- Aragonese (Aragonés): https://bugzzysegal.github.io/bugzzysegal/an/ — regional language working edition
+- Extremaduran (Estremeñu): https://bugzzysegal.github.io/bugzzysegal/ext/ — regional language working edition
+- Mirandese (Mirandés): https://bugzzysegal.github.io/bugzzysegal/mwl/ — regional language working edition
+- Arpitan (Arpitan): https://bugzzysegal.github.io/bugzzysegal/frp/ — regional language working edition
+- North Frisian (Frasch): https://bugzzysegal.github.io/bugzzysegal/frr/ — regional language working edition
+- Low German (Plattdüütsch): https://bugzzysegal.github.io/bugzzysegal/nds/ — regional language working edition
