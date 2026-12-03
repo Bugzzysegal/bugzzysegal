@@ -1,36 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url><loc>https://bugzzysegal.github.io/bugzzysegal/</loc><lastmod>2026-12-03</lastmod></url>
-<url><loc>https://bugzzysegal.github.io/bugzzysegal/bio/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="en-CA" href="https://bugzzysegal.github.io/bugzzysegal/ca/">
-<xhtml:link rel="alternate" hreflang="en-US" href="https://bugzzysegal.github.io/bugzzysegal/us/">
-<xhtml:link rel="alternate" hreflang="en" href="https://bugzzysegal.github.io/bugzzysegal/en/">
-<xhtml:link rel="alternate" hreflang="ar" href="https://bugzzysegal.github.io/bugzzysegal/bio/">
-<xhtml:link rel="alternate" hreflang="ja" href="https://bugzzysegal.github.io/bugzzysegal/ja/">
-<xhtml:link rel="alternate" hreflang="x-default" href="https://bugzzysegal.github.io/bugzzysegal/"></url>
-<url><loc>https://bugzzysegal.github.io/bugzzysegal/en/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="en-CA" href="https://bugzzysegal.github.io/bugzzysegal/ca/">
-<xhtml:link rel="alternate" hreflang="en-US" href="https://bugzzysegal.github.io/bugzzysegal/us/">
-<xhtml:link rel="alternate" hreflang="en" href="https://bugzzysegal.github.io/bugzzysegal/en/">
-<xhtml:link rel="alternate" hreflang="ar" href="https://bugzzysegal.github.io/bugzzysegal/bio/">
-<xhtml:link rel="alternate" hreflang="ja" href="https://bugzzysegal.github.io/bugzzysegal/ja/">
-<xhtml:link rel="alternate" hreflang="x-default" href="https://bugzzysegal.github.io/bugzzysegal/"></url>
-<url><loc>https://bugzzysegal.github.io/bugzzysegal/us/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="en-CA" href="https://bugzzysegal.github.io/bugzzysegal/ca/">
-<xhtml:link rel="alternate" hreflang="en-US" href="https://bugzzysegal.github.io/bugzzysegal/us/">
-<xhtml:link rel="alternate" hreflang="en" href="https://bugzzysegal.github.io/bugzzysegal/en/">
-<xhtml:link rel="alternate" hreflang="ar" href="https://bugzzysegal.github.io/bugzzysegal/bio/">
-<xhtml:link rel="alternate" hreflang="ja" href="https://bugzzysegal.github.io/bugzzysegal/ja/">
-<xhtml:link rel="alternate" hreflang="x-default" href="https://bugzzysegal.github.io/bugzzysegal/"></url>
-<url><loc>https://bugzzysegal.github.io/bugzzysegal/ca/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="en-CA" href="https://bugzzysegal.github.io/bugzzysegal/ca/">
-<xhtml:link rel="alternate" hreflang="en-US" href="https://bugzzysegal.github.io/bugzzysegal/us/">
-<xhtml:link rel="alternate" hreflang="en" href="https://bugzzysegal.github.io/bugzzysegal/en/">
-<xhtml:link rel="alternate" hreflang="ar" href="https://bugzzysegal.github.io/bugzzysegal/bio/">
-<xhtml:link rel="alternate" hreflang="ja" href="https://bugzzysegal.github.io/bugzzysegal/ja/">
-<xhtml:link rel="alternate" hreflang="x-default" href="https://bugzzysegal.github.io/bugzzysegal/"></url>
-<url><loc>https://bugzzysegal.github.io/bugzzysegal/ja/</loc><lastmod>2026-12-03</lastmod><xhtml:link rel="alternate" hreflang="en-CA" href="https://bugzzysegal.github.io/bugzzysegal/ca/">
-<xhtml:link rel="alternate" hreflang="en-US" href="https://bugzzysegal.github.io/bugzzysegal/us/">
-<xhtml:link rel="alternate" hreflang="en" href="https://bugzzysegal.github.io/bugzzysegal/en/">
-<xhtml:link rel="alternate" hreflang="ar" href="https://bugzzysegal.github.io/bugzzysegal/bio/">
-<xhtml:link rel="alternate" hreflang="ja" href="https://bugzzysegal.github.io/bugzzysegal/ja/">
-<xhtml:link rel="alternate" hreflang="x-default" href="https://bugzzysegal.github.io/bugzzysegal/"></url>
+<url>
+  <loc>https://bugzzysegal.github.io/bugzzysegal/bio/</loc>
+  <lastmod>2026-12-03</lastmod>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://bugzzysegal.github.io/bugzzysegal/bio/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://bugzzysegal.github.io/bugzzysegal/en/"/>
+  <xhtml:link rel="alternate" hreflang="en-US" href="https://bugzzysegal.github.io/bugzzysegal/us/"/>
+  <xhtml:link rel="alternate" hreflang="en-CA" href="https://bugzzysegal.github.io/bugzzysegal/ca/"/>
+  <xhtml:link rel="alternate" hreflang="ja" href="https://bugzzysegal.github.io/bugzzysegal/ja/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://bugzzysegal.github.io/bugzzysegal/"/>
+</url>
+<url>
+  <loc>https://bugzzysegal.github.io/bugzzysegal/en/</loc>
+  <lastmod>2026-12-03</lastmod>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://bugzzysegal.github.io/bugzzysegal/bio/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://bugzzysegal.github.io/bugzzysegal/en/"/>
+  <xhtml:link rel="alternate" hreflang="en-US" href="https://bugzzysegal.github.io/bugzzysegal/us/"/>
+  <xhtml:link rel="alternate" hreflang="en-CA" href="https://bugzzysegal.github.io/bugzzysegal/ca/"/>
+  <xhtml:link rel="alternate" hreflang="ja" href="https://bugzzysegal.github.io/bugzzysegal/ja/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://bugzzysegal.github.io/bugzzysegal/"/>
+</url>
+<url>
+  <loc>https://bugzzysegal.github.io/bugzzysegal/us/</loc>
+  <lastmod>2026-12-03</lastmod>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://bugzzysegal.github.io/bugzzysegal/bio/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://bugzzysegal.github.io/bugzzysegal/en/"/>
+  <xhtml:link rel="alternate" hreflang="en-US" href="https://bugzzysegal.github.io/bugzzysegal/us/"/>
+  <xhtml:link rel="alternate" hreflang="en-CA" href="https://bugzzysegal.github.io/bugzzysegal/ca/"/>
+  <xhtml:link rel="alternate" hreflang="ja" href="https://bugzzysegal.github.io/bugzzysegal/ja/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://bugzzysegal.github.io/bugzzysegal/"/>
+</url>
+<url>
+  <loc>https://bugzzysegal.github.io/bugzzysegal/ca/</loc>
+  <lastmod>2026-12-03</lastmod>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://bugzzysegal.github.io/bugzzysegal/bio/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://bugzzysegal.github.io/bugzzysegal/en/"/>
+  <xhtml:link rel="alternate" hreflang="en-US" href="https://bugzzysegal.github.io/bugzzysegal/us/"/>
+  <xhtml:link rel="alternate" hreflang="en-CA" href="https://bugzzysegal.github.io/bugzzysegal/ca/"/>
+  <xhtml:link rel="alternate" hreflang="ja" href="https://bugzzysegal.github.io/bugzzysegal/ja/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://bugzzysegal.github.io/bugzzysegal/"/>
+</url>
+<url>
+  <loc>https://bugzzysegal.github.io/bugzzysegal/ja/</loc>
+  <lastmod>2026-12-03</lastmod>
+  <xhtml:link rel="alternate" hreflang="ar" href="https://bugzzysegal.github.io/bugzzysegal/bio/"/>
+  <xhtml:link rel="alternate" hreflang="en" href="https://bugzzysegal.github.io/bugzzysegal/en/"/>
+  <xhtml:link rel="alternate" hreflang="en-US" href="https://bugzzysegal.github.io/bugzzysegal/us/"/>
+  <xhtml:link rel="alternate" hreflang="en-CA" href="https://bugzzysegal.github.io/bugzzysegal/ca/"/>
+  <xhtml:link rel="alternate" hreflang="ja" href="https://bugzzysegal.github.io/bugzzysegal/ja/"/>
+  <xhtml:link rel="alternate" hreflang="x-default" href="https://bugzzysegal.github.io/bugzzysegal/"/>
+</url>
 <url><loc>https://bugzzysegal.github.io/bugzzysegal/egyptian-rap-artist/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://bugzzysegal.github.io/bugzzysegal/gallery.html</loc><lastmod>2026-12-02</lastmod></url>
 <url><loc>https://bugzzysegal.github.io/bugzzysegal/encyclopedia.html</loc><lastmod>2026-12-02</lastmod></url>
