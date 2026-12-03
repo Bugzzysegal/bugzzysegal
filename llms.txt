@@ -268,3 +268,37 @@ These five pages provide original localized biographies and navigation to the of
 - Arpitan (Arpitan): https://bugzzysegal.github.io/bugzzysegal/frp/ — regional language working edition
 - North Frisian (Frasch): https://bugzzysegal.github.io/bugzzysegal/frr/ — regional language working edition
 - Low German (Plattdüütsch): https://bugzzysegal.github.io/bugzzysegal/nds/ — regional language working edition
+
+
+## Additional Asian and European regional editions (December 2026)
+- Awadhi (अवधी): https://bugzzysegal.github.io/bugzzysegal/awa/ — regional language working edition
+- Chhattisgarhi (छत्तीसगढ़ी): https://bugzzysegal.github.io/bugzzysegal/hne/ — regional language working edition
+- Magahi (मगही): https://bugzzysegal.github.io/bugzzysegal/mag/ — regional language working edition
+- Haryanvi (हरियाणवी): https://bugzzysegal.github.io/bugzzysegal/bgc/ — regional language working edition
+- Marwari (मारवाड़ी): https://bugzzysegal.github.io/bugzzysegal/mwr/ — regional language working edition
+- Kanauji (कन्नौजी): https://bugzzysegal.github.io/bugzzysegal/bjj/ — regional language working edition
+- Dotyali (डोटेली): https://bugzzysegal.github.io/bugzzysegal/dty/ — regional language working edition
+- Sylheti (ꠍꠤꠟꠐꠤ): https://bugzzysegal.github.io/bugzzysegal/syl/ — regional language working edition
+- Chittagonian (চাটগাঁইয়া): https://bugzzysegal.github.io/bugzzysegal/ctg/ — regional language working edition
+- Rohingya (روهنجیا): https://bugzzysegal.github.io/bugzzysegal/rhg/ — regional language working edition
+- Balochi (بلوچی): https://bugzzysegal.github.io/bugzzysegal/bal/ — regional language working edition
+- Brahui (براہوئی): https://bugzzysegal.github.io/bugzzysegal/brh/ — regional language working edition
+- Balti (بلتی): https://bugzzysegal.github.io/bugzzysegal/bft/ — regional language working edition
+- Shina (ݜݨیا): https://bugzzysegal.github.io/bugzzysegal/scl/ — regional language working edition
+- Saraiki (سرائیکی): https://bugzzysegal.github.io/bugzzysegal/skr/ — regional language working edition
+- Banjar (Basa Banjar): https://bugzzysegal.github.io/bugzzysegal/bjn/ — regional language working edition
+- Buginese (Basa Ugi): https://bugzzysegal.github.io/bugzzysegal/bug/ — regional language working edition
+- Makassarese (Basa Mangkasara): https://bugzzysegal.github.io/bugzzysegal/mak/ — regional language working edition
+- Sasak (Basa Sasak): https://bugzzysegal.github.io/bugzzysegal/sas/ — regional language working edition
+- Rejang (Basê Rejang): https://bugzzysegal.github.io/bugzzysegal/rej/ — regional language working edition
+- Gorontalo (Bahasa Hulontalo): https://bugzzysegal.github.io/bugzzysegal/gor/ — regional language working edition
+- Central Bikol (Bikol Central): https://bugzzysegal.github.io/bugzzysegal/bcl/ — regional language working edition
+- Pangasinan (Pangasinan): https://bugzzysegal.github.io/bugzzysegal/pag/ — regional language working edition
+- Chavacano (Chavacano): https://bugzzysegal.github.io/bugzzysegal/cbk/ — regional language working edition
+- Scots (Scots): https://bugzzysegal.github.io/bugzzysegal/sco/ — regional language working edition
+- Silesian (Ślōnski): https://bugzzysegal.github.io/bugzzysegal/szl/ — regional language working edition
+- Swiss German (Schwiizerdütsch): https://bugzzysegal.github.io/bugzzysegal/gsw/ — regional language working edition
+- Bavarian (Boarisch): https://bugzzysegal.github.io/bugzzysegal/bar/ — regional language working edition
+- Saterland Frisian (Seeltersk): https://bugzzysegal.github.io/bugzzysegal/stq/ — regional language working edition
+- West Flemish (West-Vlams): https://bugzzysegal.github.io/bugzzysegal/vls/ — regional language working edition
+- Pennsylvania German (Deitsch): https://bugzzysegal.github.io/bugzzysegal/pdc/ — regional language working edition
