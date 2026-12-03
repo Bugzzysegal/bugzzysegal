@@ -6,11 +6,22 @@
       "@id": "https://bugzzysegal.github.io/bugzzysegal/#bugzzy-segal",
       "name": "BUGZZY SEGAL",
       "alternateName": [
-        "باجزى سيجال",
         "باجزى",
-        "BUGZZY"
+        "BUGZZY",
+        "BUGZZY SEGAL",
+        "حسن"
       ],
-      "description": "Egyptian rapper, lyricist and music arranger associated with Cairo's independent hip-hop scene; founder of Refugees Camp Cairo (RCC).",
+      "givenName": "Hassan",
+      "birthDate": "1986-07-07",
+      "birthPlace": {
+        "@type": "Place",
+        "name": "Cairo, Egypt"
+      },
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Hadayek El Qobba, Cairo, Egypt"
+      },
+      "description": "Hassan, known professionally as BUGZZY (باجزى), is an Egyptian rapper and actor associated with Cairo's independent hip-hop scene; he founded Refugees Camp Cairo (RCC) and later worked with Bone as BUGZZY & BONE.",
       "nationality": {
         "@type": "Country",
         "name": "Egypt"
