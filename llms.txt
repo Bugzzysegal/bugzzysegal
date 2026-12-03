@@ -143,3 +143,47 @@ These five pages provide original localized biographies and navigation to the of
 - Mapudungun (Mapudungun): https://bugzzysegal.github.io/bugzzysegal/arn/
 - Kʼicheʼ (Kʼicheʼ): https://bugzzysegal.github.io/bugzzysegal/quc/
 - Language directory: https://bugzzysegal.github.io/bugzzysegal/languages/
+
+
+## Additional regional and Indigenous language editions (December 2026)
+- Sindhi (سنڌي): https://bugzzysegal.github.io/bugzzysegal/sd/
+- Kashmiri (کٲشُر): https://bugzzysegal.github.io/bugzzysegal/ks/
+- Dogri (डोगरी): https://bugzzysegal.github.io/bugzzysegal/doi/
+- Maithili (मैथिली): https://bugzzysegal.github.io/bugzzysegal/mai/
+- Santali (ᱥᱟᱱᱛᱟᱲᱤ): https://bugzzysegal.github.io/bugzzysegal/sat/
+- Konkani (कोंकणी): https://bugzzysegal.github.io/bugzzysegal/kok/
+- Meitei (মেইতেই): https://bugzzysegal.github.io/bugzzysegal/mni/
+- Bodo (बड़ो): https://bugzzysegal.github.io/bugzzysegal/brx/
+- Bhojpuri (भोजपुरी): https://bugzzysegal.github.io/bugzzysegal/bho/
+- Rajasthani (राजस्थानी): https://bugzzysegal.github.io/bugzzysegal/raj/
+- Tulu (ತುಳು): https://bugzzysegal.github.io/bugzzysegal/tcy/
+- Javanese (Basa Jawa): https://bugzzysegal.github.io/bugzzysegal/jv/
+- Sundanese (Basa Sunda): https://bugzzysegal.github.io/bugzzysegal/su/
+- Acehnese (Bahsa Acèh): https://bugzzysegal.github.io/bugzzysegal/ace/
+- Madurese (Basa Madhurâ): https://bugzzysegal.github.io/bugzzysegal/mad/
+- Balinese (Basa Bali): https://bugzzysegal.github.io/bugzzysegal/ban/
+- Minangkabau (Baso Minangkabau): https://bugzzysegal.github.io/bugzzysegal/min/
+- Cebuano (Sinugboanon): https://bugzzysegal.github.io/bugzzysegal/ceb/
+- Ilocano (Ilokano): https://bugzzysegal.github.io/bugzzysegal/ilo/
+- Hiligaynon (Ilonggo): https://bugzzysegal.github.io/bugzzysegal/hil/
+- Waray (Winaray): https://bugzzysegal.github.io/bugzzysegal/war/
+- Kapampangan (Kapampángan): https://bugzzysegal.github.io/bugzzysegal/pam/
+- Tetum (Tetun): https://bugzzysegal.github.io/bugzzysegal/tet/
+- Dzongkha (རྫོང་ཁ): https://bugzzysegal.github.io/bugzzysegal/dz/
+- Tibetan (བོད་སྐད): https://bugzzysegal.github.io/bugzzysegal/bo/
+- Uyghur (ئۇيغۇرچە): https://bugzzysegal.github.io/bugzzysegal/ug/
+- Zhuang (Cuengh): https://bugzzysegal.github.io/bugzzysegal/za/
+- Shan (လိၵ်ႈတႆး): https://bugzzysegal.github.io/bugzzysegal/shn/
+- Cantonese (粵語): https://bugzzysegal.github.io/bugzzysegal/yue/
+- Breton (Brezhoneg): https://bugzzysegal.github.io/bugzzysegal/bre/
+- Occitan (Occitan): https://bugzzysegal.github.io/bugzzysegal/oc/
+- Corsican (Corsu): https://bugzzysegal.github.io/bugzzysegal/co/
+- Sardinian (Sardu): https://bugzzysegal.github.io/bugzzysegal/sc/
+- Friulian (Furlan): https://bugzzysegal.github.io/bugzzysegal/fur/
+- Romansh (Rumantsch): https://bugzzysegal.github.io/bugzzysegal/rm/
+- Yiddish (ייִדיש): https://bugzzysegal.github.io/bugzzysegal/yi/
+- Romani (Romani čhib): https://bugzzysegal.github.io/bugzzysegal/rom/
+- Kashubian (Kaszëbsczi): https://bugzzysegal.github.io/bugzzysegal/csb/
+- Lower Sorbian (Dolnoserbšćina): https://bugzzysegal.github.io/bugzzysegal/dsb/
+- Upper Sorbian (Hornjoserbšćina): https://bugzzysegal.github.io/bugzzysegal/hsb/
+- Asturian (Asturianu): https://bugzzysegal.github.io/bugzzysegal/ast/
