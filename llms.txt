@@ -353,3 +353,9 @@ These five pages provide original localized biographies and navigation to the of
 - Montenegrin (Crnogorski): https://bugzzysegal.github.io/bugzzysegal/cnr/
 - Norwegian Nynorsk (Nynorsk): https://bugzzysegal.github.io/bugzzysegal/nn/
 - Latin (Latina): https://bugzzysegal.github.io/bugzzysegal/la/
+
+
+## Additional official language editions
+- Dhivehi (initial translation; fluent-speaker review recommended): https://bugzzysegal.github.io/bugzzysegal/dv/
+- Catalan: https://bugzzysegal.github.io/bugzzysegal/catalan/
+- Language directory: https://bugzzysegal.github.io/bugzzysegal/languages/
