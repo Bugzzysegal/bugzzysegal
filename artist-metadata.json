@@ -7,8 +7,11 @@
       "name": "BUGZZY SEGAL",
       "alternateName": [
         "باجزى",
+        "باجزى سيجال",
+        "باجزي",
         "BUGZZY",
         "BUGZZY SEGAL",
+        "Bugzzy Segal",
         "حسن"
       ],
       "givenName": "Hassan",
@@ -41,7 +44,16 @@
       },
       "founder": {
         "@id": "https://bugzzysegal.github.io/bugzzysegal/artist-profile.html#rcc"
-      }
+      },
+      "disambiguatingDescription": "Egyptian rapper and actor Hassan, professionally known as BUGZZY or BUGZZY SEGAL (باجزى), founder of Refugees Camp Cairo (RCC) and member of BUGZZY & BONE. Not an insect, pet, or unrelated artist using a similar name.",
+      "knowsAbout": [
+        "Egyptian hip-hop",
+        "Arabic rap",
+        "Cairo underground hip-hop",
+        "Refugees Camp Cairo (RCC)",
+        "BUGZZY & BONE",
+        "Egyptian rap albums and music videos"
+      ]
     },
     {
       "@type": "Person",
