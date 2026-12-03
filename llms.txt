@@ -324,3 +324,26 @@ These five pages provide original localized biographies and navigation to the of
 - Aramaic (ܐܪܡܝܐ): https://bugzzysegal.github.io/bugzzysegal/arc/ — regional language working edition
 - Assyrian Neo-Aramaic (ܐܬܘܪܝܐ): https://bugzzysegal.github.io/bugzzysegal/aii/ — regional language working edition
 - Chaldean Neo-Aramaic (ܟܠܕܝܐ): https://bugzzysegal.github.io/bugzzysegal/cld/ — regional language working edition
+
+
+## Additional Indigenous language draft editions (December 2026)
+- Asháninka (Asháninka): https://bugzzysegal.github.io/bugzzysegal/cni/ — community language draft
+- Shipibo-Conibo (Shipibo-Konibo): https://bugzzysegal.github.io/bugzzysegal/shp/ — community language draft
+- Shuar (Shuar chicham): https://bugzzysegal.github.io/bugzzysegal/jiv/ — community language draft
+- Ese Ejja (Ese Ejja): https://bugzzysegal.github.io/bugzzysegal/ese/ — community language draft
+- Cavineña (Cavineña): https://bugzzysegal.github.io/bugzzysegal/cav/ — community language draft
+- Nasa Yuwe (Nasa Yuwe): https://bugzzysegal.github.io/bugzzysegal/pbb/ — community language draft
+- Qom (Qom l’aqtaqa): https://bugzzysegal.github.io/bugzzysegal/tob/ — community language draft
+- Chachi (Cha’palaa): https://bugzzysegal.github.io/bugzzysegal/cbi/ — community language draft
+- Awa-Cuaiquer (Awa Pit): https://bugzzysegal.github.io/bugzzysegal/kwi/ — community language draft
+- Coatlán Mixe (Ayuujk): https://bugzzysegal.github.io/bugzzysegal/mco/ — community language draft
+- Ayutla Mixtec (Tu’un Savi): https://bugzzysegal.github.io/bugzzysegal/miy/ — community language draft
+- Central Mazahua (Jñatrjo): https://bugzzysegal.github.io/bugzzysegal/maz/ — community language draft
+- Eastern Otomi (Hñähñu): https://bugzzysegal.github.io/bugzzysegal/otm/ — community language draft
+- Mezquital Otomi (Hñähñu): https://bugzzysegal.github.io/bugzzysegal/ote/ — community language draft
+- Ojitlán Chinantec (Tsa köw): https://bugzzysegal.github.io/bugzzysegal/chj/ — community language draft
+- Eastern Highland Chatino (Cha’ jna’a): https://bugzzysegal.github.io/bugzzysegal/cly/ — community language draft
+- Nopala Chatino (Cha’ jna’a): https://bugzzysegal.github.io/bugzzysegal/cya/ — community language draft
+- Huautla Mazatec (Enna): https://bugzzysegal.github.io/bugzzysegal/mau/ — community language draft
+- Yaqui (Yoeme): https://bugzzysegal.github.io/bugzzysegal/yaq/ — community language draft
+- Central Tarahumara (Rarámuri): https://bugzzysegal.github.io/bugzzysegal/tar/ — community language draft
