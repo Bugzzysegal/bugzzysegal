@@ -113,3 +113,33 @@ These five pages provide original localized biographies and navigation to the of
 - Core topics: Egyptian rap, Egyptian hip-hop, Arabic hip-hop, Cairo rap, independent Egyptian music, Refugees Camp Cairo (RCC), BUGZZY & BONE.
 
 - Additional Asian and European editions: Mongolian, Burmese, Khmer, Lao, Sinhala, Kyrgyz, Tajik, Turkmen, Albanian, Croatian, Serbian, Slovak, Slovenian, Irish and Basque. Directory: https://bugzzysegal.github.io/bugzzysegal/languages/.
+
+
+## Additional official language editions (December 2026)
+- Punjabi (ਪੰਜਾਬੀ): https://bugzzysegal.github.io/bugzzysegal/pa/
+- Telugu (తెలుగు): https://bugzzysegal.github.io/bugzzysegal/te/
+- Malayalam (മലയാളം): https://bugzzysegal.github.io/bugzzysegal/ml/
+- Kannada (ಕನ್ನಡ): https://bugzzysegal.github.io/bugzzysegal/kn/
+- Gujarati (ગુજરાતી): https://bugzzysegal.github.io/bugzzysegal/gu/
+- Marathi (मराठी): https://bugzzysegal.github.io/bugzzysegal/mr/
+- Assamese (অসমীয়া): https://bugzzysegal.github.io/bugzzysegal/as/
+- Odia (ଓଡ଼ିଆ): https://bugzzysegal.github.io/bugzzysegal/or/
+- Pashto (پښتو): https://bugzzysegal.github.io/bugzzysegal/ps/
+- Uzbek (Oʻzbekcha): https://bugzzysegal.github.io/bugzzysegal/uz/
+- Estonian (Eesti keel): https://bugzzysegal.github.io/bugzzysegal/et/
+- Latvian (Latviešu): https://bugzzysegal.github.io/bugzzysegal/lv/
+- Lithuanian (Lietuvių): https://bugzzysegal.github.io/bugzzysegal/lt/
+- Maltese (Malti): https://bugzzysegal.github.io/bugzzysegal/mt/
+- Icelandic (Íslenska): https://bugzzysegal.github.io/bugzzysegal/is/
+- Macedonian (Македонски): https://bugzzysegal.github.io/bugzzysegal/mk/
+- Belarusian (Беларуская): https://bugzzysegal.github.io/bugzzysegal/be/
+- Bosnian (Bosanski): https://bugzzysegal.github.io/bugzzysegal/bs/
+- Luxembourgish (Lëtzebuergesch): https://bugzzysegal.github.io/bugzzysegal/lb/
+- Welsh (Cymraeg): https://bugzzysegal.github.io/bugzzysegal/cy/
+- Faroese (Føroyskt): https://bugzzysegal.github.io/bugzzysegal/fo/
+- Scottish Gaelic (Gàidhlig): https://bugzzysegal.github.io/bugzzysegal/gd/
+- Galician (Galego): https://bugzzysegal.github.io/bugzzysegal/gl/
+- Papiamento (Papiamento): https://bugzzysegal.github.io/bugzzysegal/pap/
+- Mapudungun (Mapudungun): https://bugzzysegal.github.io/bugzzysegal/arn/
+- Kʼicheʼ (Kʼicheʼ): https://bugzzysegal.github.io/bugzzysegal/quc/
+- Language directory: https://bugzzysegal.github.io/bugzzysegal/languages/
