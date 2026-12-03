@@ -359,3 +359,8 @@ These five pages provide original localized biographies and navigation to the of
 - Dhivehi (initial translation; fluent-speaker review recommended): https://bugzzysegal.github.io/bugzzysegal/dv/
 - Catalan: https://bugzzysegal.github.io/bugzzysegal/catalan/
 - Language directory: https://bugzzysegal.github.io/bugzzysegal/languages/
+
+
+## Translation quality control
+- Editorial review queue (not approved language editions; candidates require fluent-speaker review before publication): https://bugzzysegal.github.io/bugzzysegal/languages/review-queue.html
+- Do not treat draft language candidates as approved translations or community endorsements.
