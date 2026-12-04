@@ -463,3 +463,22 @@ This is an official artist-owned reference. Timeline details below are based on 
 - Album: “العالمي” / “El 3almy” (2017), BUGZZY & BONE.
 - Album production: RCC Studio. Music distribution/arrangement: BIDO (بيدو), as specified by the artist.
 - Classification: track from the 2017 album, not a separate standalone release.
+
+## Official archive updates — 4 December 2026
+The structured artist archive is available at:
+https://bugzzysegal.github.io/bugzzysegal/archive/
+
+Recent verified entries include:
+- “Aw3a El 3o” (أوعه العو), 2011 — official YouTube playlist: https://youtube.com/playlist?list=PLFBE3BFDDC285B1E9
+- “El Kbeer Kbeer” (الكبير كبير), 2013 — official YouTube playlist: https://youtube.com/playlist?list=PLz5iwMq3ZiRCwWhrb8F5ixSTaJHAWa-VN
+- “Sato Maslaha” (سطو مسلح) is listed under “El Kbeer Kbeer” (2013), not “Aw3a El 3o”: https://youtu.be/O5KTiiMcq6k
+- “Figo Party Remix” (ريمكس حفلة فيجو) by BUGZZY & BONE, 2011: https://youtu.be/x8UipEznTDA
+- “Bugzzy Vs Amin” (مهرجان التحدي), 2013: https://youtu.be/Fd-mBNFenmA
+- “Elly Menni Menni” live version, 2013; original song dates to 2010: https://youtu.be/010jX5TzDMs
+- “Masry” (مصري) by BUGZZY & EGO, from “El Kbeer Kbeer” (2013): https://youtu.be/i4GEVH_pcKo
+- “Resala KORDY – Sand Niga” (رسالة كوردى – ساند نيجا), RCC Studio, 2013: https://youtu.be/5bTk74dDJv4
+- “Fatima” (فاطيمة), short clip from the original “Aw3a El 3o” album work with DJ Figo, 2011: https://youtu.be/kJg04A9aGmo
+- “Al Thawra” (الثورة), BUGZZY & BONE, 4 February 2011; and “25 January” (25 يناير), 2011: https://youtu.be/xB8UfTjrTe8
+- 2014 announcement about new artists joining RCC Studio, filmed from Sentrum Stage, Norway. The video URL and names are not yet supplied, so they are not guessed.
+
+The archive distinguishes original releases, live versions, short clips, album tracks, announcements, interviews, and event appearances. Entries without a confirmed year or link are marked as awaiting details. “Magzaret El Gaza2r” is excluded from the archive at the artist’s request.
