@@ -1,5 +1,28 @@
+# Public search and AI discovery access
 User-agent: *
+Allow: /
+
+# Search and answer-engine crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
 Allow: /
 
 Sitemap: https://bugzzysegal.github.io/bugzzysegal/sitemap.xml
 Sitemap: https://bugzzysegal.github.io/bugzzysegal/image-sitemap.xml
+
+# AI-readable artist reference
+# https://bugzzysegal.github.io/bugzzysegal/llms.txt
