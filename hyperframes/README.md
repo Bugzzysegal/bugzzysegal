@@ -5,7 +5,14 @@ An editable 32-second, 16:9 HTML-native motion-graphics composition built with H
 ## Included
 - Eight 4-second scenes using original image files already in the site repository.
 - Dark hip-hop visual language, red accent, kinetic titles, slow photo movement and transitions.
-- No generated footage, no paid rendering service, and no audio track added yet.
+- The original Google Drive archive clip is embedded on the main artist site and archive page.
+- The supplied archive clip was imported successfully for editing (MOV; vidIQ import ID: `9d360048-f092-4122-9bfc-e22fa880bc89`). The clip already contains the supplied «اللي مني مني» audio; do not add a second copy of the song over it.
+- No paid rendering service has been used. The final MP4 has not yet been rendered.
+
+## Original archive clip
+- [Open original video on Google Drive](https://drive.google.com/file/d/1VqYa9V4rmnB82bE0wekI0_n-7aaTrlHH/view)
+- [Open artist site](https://bugzzysegal.github.io/bugzzysegal/)
+- [Open full archive](https://bugzzysegal.github.io/bugzzysegal/archive/)
 
 ## Render locally
 Requirements: Node.js 22.19+ and FFmpeg.
