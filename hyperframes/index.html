@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BUGZZY SEGAL — Archive Film</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#080909;color:#fff;font-family:Arial,Helvetica,sans-serif}
+#stage{position:relative;width:1920px;height:1080px;overflow:hidden;background:#080909}
+.scene{position:absolute;inset:0;opacity:0;overflow:hidden;background:#080909}
+.scene img{width:100%;height:100%;object-fit:cover;filter:contrast(1.08) saturate(.78);transform:scale(1.08)}
+.scene:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.78),rgba(0,0,0,.08) 72%),linear-gradient(0deg,rgba(0,0,0,.58),transparent 55%)}
+.shade{position:absolute;inset:0;background:radial-gradient(circle at 78% 45%,transparent 0 24%,rgba(0,0,0,.46) 80%)}
+.kicker{position:absolute;z-index:2;left:112px;top:110px;color:#ef342c;font-size:26px;letter-spacing:9px;font-weight:800}
+.headline{position:absolute;z-index:2;left:105px;bottom:205px;max-width:1200px;font-size:94px;line-height:1.02;font-weight:900;letter-spacing:-3px;text-transform:uppercase;text-shadow:0 8px 30px #000}
+.sub{position:absolute;z-index:2;left:112px;bottom:135px;color:#e6e3dd;font-size:30px;letter-spacing:5px}
+.rule{position:absolute;z-index:2;left:112px;bottom:100px;width:240px;height:8px;background:#ed3026}
+.brand{position:absolute;z-index:3;right:105px;top:105px;font-size:26px;font-weight:900;letter-spacing:5px;color:#fff}
+.brand span{color:#ed3026}
+.grain{pointer-events:none;position:absolute;z-index:5;inset:0;opacity:.13;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.45'/%3E%3C/svg%3E")}
+.progress{position:absolute;z-index:8;left:0;bottom:0;height:8px;width:100%;background:#ffffff22}
+.progress:before{content:"";display:block;height:100%;width:100%;background:#ed3026;transform-origin:left;transform:scaleX(0)}
+</style>
+</head>
+<body>
+<div id="stage" data-composition-id="bugzzy-archive-film" data-width="1920" data-height="1080">
+  <section class="scene" data-start="0" data-duration="4" data-track-index="0"><img src="../IMG_2618.jpeg" alt=""><div class="shade"></div><div class="kicker">OFFICIAL ARTIST ARCHIVE</div><div class="headline">BUGZZY<br>SEGAL</div><div class="sub">EGYPTIAN RAP · RCC · BUGZZY &amp; BONE</div><div class="rule"></div><div class="brand">BUGZZY<span>.</span></div></section>
+  <section class="scene" data-start="4" data-duration="4" data-track-index="0"><img src="../IMG_0161.jpeg" alt=""><div class="shade"></div><div class="kicker">LIVE PERFORMANCE · 2013</div><div class="headline">FROM THE<br>STREETS TO THE STAGE</div><div class="sub">TOWNHOUSE CONCERT ARCHIVE</div><div class="rule"></div><div class="brand">RCC<span>.</span></div></section>
+  <section class="scene" data-start="8" data-duration="4" data-track-index="0"><img src="../IMG_0162.jpeg" alt=""><div class="shade"></div><div class="kicker">THE SOUND OF RCC</div><div class="headline">BUILT FROM<br>THE ROOM UP</div><div class="sub">HOME RECORDINGS · RCC STUDIO</div><div class="rule"></div><div class="brand">RCC<span>.</span></div></section>
+  <section class="scene" data-start="12" data-duration="4" data-track-index="0"><img src="../IMG_0281.jpeg" alt=""><div class="shade"></div><div class="kicker">2011 · THE ALBUM</div><div class="headline">O3A EL 3O</div><div class="sub">BUGZZY · BONE · RCC</div><div class="rule"></div><div class="brand">BUGZZY<span>.</span></div></section>
+  <section class="scene" data-start="16" data-duration="4" data-track-index="0"><img src="../IMG_0279.jpeg" alt=""><div class="shade"></div><div class="kicker">2013 · THE ALBUM</div><div class="headline">EL KBEER<br>KBEER</div><div class="sub">BUGZZY &amp; BONE · RCC STUDIO</div><div class="rule"></div><div class="brand">BUGZZY<span>.</span></div></section>
+  <section class="scene" data-start="20" data-duration="4" data-track-index="0"><img src="../IMG_0282.jpeg" alt=""><div class="shade"></div><div class="kicker">THE VISUAL ARCHIVE</div><div class="headline">NINJA</div><div class="sub">BUGZZY · BONE · GHOST</div><div class="rule"></div><div class="brand">BUGZZY<span>.</span></div></section>
+  <section class="scene" data-start="24" data-duration="4" data-track-index="0"><img src="../IMG_0276.jpeg" alt=""><div class="shade"></div><div class="kicker">THE CREW · THE MOVEMENT</div><div class="headline">ONE ERA.<br>ONE SOUND.</div><div class="sub">BUGZZY &amp; BONE · RCC</div><div class="rule"></div><div class="brand">RCC<span>.</span></div></section>
+  <section class="scene" data-start="28" data-duration="4" data-track-index="0"><img src="../IMG_0285.jpeg" alt=""><div class="shade"></div><div class="kicker">ARCHIVE PRESERVED</div><div class="headline">THE STORY<br>CONTINUES</div><div class="sub">BUGZZY SEGAL · OFFICIAL ARCHIVE</div><div class="rule"></div><div class="brand">BUGZZY<span>.</span></div></section>
+  <div class="grain"></div><div class="progress"></div>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script>
+  const scenes=[...document.querySelectorAll(".scene")];
+  const tl=gsap.timeline({paused:true});
+  scenes.forEach((scene,i)=>{
+    const start=i*4;
+    const img=scene.querySelector("img");
+    const words=scene.querySelectorAll(".kicker,.headline,.sub,.rule,.brand");
+    tl.set(scene,{opacity:1},start);
+    tl.fromTo(img,{scale:1.14,x: i%2?18:-18},{scale:1.02,x:0,duration:4,ease:"none"},start);
+    tl.fromTo(words,{opacity:0,y:26},{opacity:1,y:0,duration:.55,stagger:.08,ease:"power2.out"},start+.25);
+    tl.to(words,{opacity:0,y:-14,duration:.35,stagger:.025,ease:"power1.in"},start+3.45);
+    tl.to(scene,{opacity:0,duration:.3},start+3.7);
+  });
+  window.__timelines=window.__timelines||{};
+  window.__timelines["bugzzy-archive-film"]=tl;
+  </script>
+</div>
+</body>
+</html>
