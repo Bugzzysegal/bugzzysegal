@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BUGZZY SEGAL — Motion Archive</title>
+<meta name="description" content="A cinematic motion archive of BUGZZY, BUGZZY & BONE and RCC using original artist photographs.">
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#080808;color:#fff;font-family:Arial,Helvetica,sans-serif;overflow:hidden}
+#stage{position:relative;width:100%;height:100%;aspect-ratio:16/9;max-height:100vh;overflow:hidden;background:#080808}
+.scene{position:absolute;inset:0;opacity:0;animation:show 32s linear infinite}
+.scene img{position:absolute;width:100%;height:100%;object-fit:cover;filter:brightness(.66) saturate(.82);transform:scale(1.04);animation:push 5s ease-in-out infinite alternate}
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.20) 72%),linear-gradient(0deg,rgba(0,0,0,.56),transparent 55%)}
+.copy{position:absolute;left:6%;right:5%;bottom:14%;max-width:1250px}
+.eyebrow{font-size:clamp(10px,1.5vw,27px);letter-spacing:.28em;color:#f04444;font-weight:700;margin-bottom:2.2%}
+h1{font-size:clamp(30px,6vw,112px);line-height:.96;letter-spacing:-.04em;margin:0 0 2%;font-weight:900;text-transform:uppercase}
+p{font-size:clamp(11px,1.8vw,34px);letter-spacing:.12em;color:#ddd;margin:0;font-weight:600}
+.rule{height:5px;width:9%;background:#d51f2a;margin-top:3%}
+@keyframes show{0%,2%{opacity:0}4%,13%{opacity:1}16%,100%{opacity:0}}
+@keyframes push{from{transform:scale(1.04)}to{transform:scale(1.12)}}
+.scene:nth-child(1){animation-delay:0s}.scene:nth-child(2){animation-delay:4.5s}.scene:nth-child(3){animation-delay:9s}.scene:nth-child(4){animation-delay:13.5s}.scene:nth-child(5){animation-delay:18s}.scene:nth-child(6){animation-delay:22.5s}.scene:nth-child(7){animation-delay:27s}
+.scene:nth-child(7) img{object-fit:contain;background:#111;filter:none}.scene:nth-child(7) .shade{background:linear-gradient(90deg,rgba(0,0,0,.8),rgba(0,0,0,.06) 85%)}
+@media(prefers-reduced-motion:reduce){.scene{animation:none;opacity:0}.scene:first-child{opacity:1}.scene img{animation:none}}
+</style></head>
+<body><main id="stage">
+<section class="scene"><img src="../../IMG_2618.jpeg" alt="BUGZZY and BONE original archive photograph"><div class="shade"></div><div class="copy"><div class="eyebrow">EGYPTIAN HIP-HOP ARCHIVE</div><h1>BUGZZY<br>&amp; BONE</h1><p>OFFICIAL ARCHIVE · RCC</p><div class="rule"></div></div></section>
+<section class="scene"><img src="../../IMG_0159.jpeg" alt="Magal Shamal original artwork"><div class="shade"></div><div class="copy"><div class="eyebrow">THE MUSIC</div><h1>MAGAL<br>SHAMAL</h1><p>BUGZZY &amp; BONE · ORIGINAL ARCHIVE</p><div class="rule"></div></div></section>
+<section class="scene"><img src="../../IMG_0162.jpeg" alt="Original RCC studio recording photo"><div class="shade"></div><div class="copy"><div class="eyebrow">FROM THE ROOM TO THE STUDIO</div><h1>RCC<br>STUDIO</h1><p>INDEPENDENT RECORDING · CAIRO</p><div class="rule"></div></div></section>
+<section class="scene"><img src="../../IMG_0277.jpeg" alt="Original live gathering photo"><div class="shade"></div><div class="copy"><div class="eyebrow">THE PEOPLE · THE STREETS</div><h1>CAIRO<br>UNDERGROUND</h1><p>LIVE MOMENTS FROM THE ARCHIVE</p><div class="rule"></div></div></section>
+<section class="scene"><img src="../../IMG_0283.jpeg" alt="Ninja original music artwork"><div class="shade"></div><div class="copy"><div class="eyebrow">THE RELEASES</div><h1>NINJA</h1><p>RCC · MUSIC ARCHIVE</p><div class="rule"></div></div></section>
+<section class="scene"><img src="../../IMG_0269.jpeg" alt="Mayhemnish original artwork"><div class="shade"></div><div class="copy"><div class="eyebrow">ARCHIVED WORK</div><h1>MAYHEMNISH</h1><p>BUGZZY SEGAL · ORIGINAL ARCHIVE</p><div class="rule"></div></div></section>
+<section class="scene"><img src="../../bigo-awards-2021.png" alt="BugzzyS BIGO GALA 2021 awards"><div class="shade"></div><div class="copy"><div class="eyebrow">A SEPARATE MILESTONE · 2021</div><h1>BUGZZYS</h1><p>TOP 1 MC SUPPORTER · TOP 1 BIGO LIVE HOST</p><div class="rule"></div></div></section>
+</main></body></html>
